@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mechstage-db"
+version = "1.0.0"
+description = "100%-English stage, workup, and proton-carrier organic/biosynthetic mechanism database & zero-dependency SQLite/FTS5 CLI"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+render = ["rdkit"]
+
+[project.scripts]
+mechstage-db = "mechstage_db.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mechstage_db*"]

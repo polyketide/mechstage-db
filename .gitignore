@@ -1,0 +1,13 @@
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+__pycache__/
+*.py[cod]
+.pytest_cache/
+site/
+dist/
+build/
+*.egg-info/
+.DS_Store
+._*
+!examples/demo/*

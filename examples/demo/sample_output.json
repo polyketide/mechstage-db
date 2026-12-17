@@ -1,0 +1,109 @@
+{
+  "version": "1.0.0",
+  "stats": {
+    "table_counts": {
+      "hcl_hydration_instances": 10,
+      "lit_chemdraw_specs": 2215,
+      "mcsa_entries": 1003,
+      "mcsa_residues": 5248,
+      "mcsa_steps": 4577,
+      "mite_reactions": 827,
+      "proton_carrier_events": 535,
+      "pymol_3d_mech_crossval": 661,
+      "sqlite_sequence": 6,
+      "sqlite_stat1": 17,
+      "sqlite_stat4": 81,
+      "stage_elementary_steps": 5615,
+      "stage_reaction_records": 1378,
+      "stage_species": 20320,
+      "validated_compounds": 2694
+    },
+    "stage_cohorts": {
+      "canonical_archetypes": 144,
+      "enzymology_open": 124,
+      "literature_biosyn_open": 123,
+      "literature_mechanisms": 395,
+      "literature_modern": 38,
+      "mcsa_catalytic_open": 529,
+      "orgsyn_open": 25
+    },
+    "fts_rows": 8778
+  },
+  "mcsa_sample": [
+    {
+      "reaction_id": "mcsa_0001-S1",
+      "case_id": "mcsa_0001",
+      "cohort": "mcsa_catalytic_open",
+      "stage_id": "S1",
+      "reaction_type": "enzymatic_catalysis",
+      "is_workup": 0,
+      "validation_mode": "concrete",
+      "title": "glutamate racemase (M-CSA M0001)",
+      "conditions": "Enzymatic catalysis | EC 5.1.1.3 | UniProt P56868",
+      "evidence": "EMBL-EBI M-CSA M0001 (CC BY 4.0) | EC 5.1.1.3 | UniProt P56868 | DOI: 10.1038/8223",
+      "n_steps": 4,
+      "n_arrows": 10,
+      "n_arrows_1e": 0,
+      "s4_exact_steps": 4,
+      "alt_kekule_exact_steps": 4
+    }
+  ],
+  "orgsyn_sample": [
+    {
+      "reaction_id": "osyn0003-S1",
+      "case_id": "osyn0003",
+      "cohort": "orgsyn_open",
+      "stage_id": "S1",
+      "reaction_type": "transformation",
+      "is_workup": 0,
+      "validation_mode": "concrete",
+      "title": "Benzilic acid rearrangement of benzil",
+      "conditions": "KOH, EtOH/H2O, reflux; then H3O+",
+      "evidence": "DOI: 10.15227/orgsyn.001.0029 | Organic Syntheses (Open Access): BENZILIC ACID",
+      "n_steps": 3,
+      "n_arrows": 7,
+      "n_arrows_1e": 0,
+      "s4_exact_steps": 3,
+      "alt_kekule_exact_steps": 3
+    }
+  ],
+  "canonical_prephenic_acid": [
+    {
+      "reaction_id": "fold_chorismate_claisen-S1",
+      "case_id": "fold_chorismate_claisen",
+      "cohort": "enzymology_open",
+      "stage_id": "S1",
+      "reaction_type": "transformation",
+      "is_workup": 0,
+      "validation_mode": "concrete",
+      "title": "chorismate_claisen",
+      "conditions": "enzymatic / biosynthetic model",
+      "evidence": "EMBL-EBI M-CSA M0081 (chorismate mutase (AroQ), EC 5.4.99.5, CC BY 4.0) | MITE MITE0000472 (CC0/MIT)",
+      "n_steps": 1,
+      "n_arrows": 3,
+      "n_arrows_1e": 0,
+      "s4_exact_steps": 0,
+      "alt_kekule_exact_steps": 0
+    }
+  ],
+  "compound_sample": [
+    {
+      "name": "Prephenic acid",
+      "inchikey": "FPWMCUPFBRFMLH-HDKIZWTHSA-N",
+      "inchikey14": "FPWMCUPFBRFMLH",
+      "canonical_smiles": "O=C(O)C(=O)C[C@]1(C(=O)O)C=C[C@H](O)C=C1",
+      "formula": "C10H10O6",
+      "heavy_atoms": "16",
+      "sources": "public_chemical_structure_rdkit_verified"
+    },
+    {
+      "name": "prephenic acid",
+      "inchikey": "FPWMCUPFBRFMLH-XGAOUMNUSA-N",
+      "inchikey14": "FPWMCUPFBRFMLH",
+      "canonical_smiles": "O=C(O)C(=O)C[C@]1(C(=O)O)C=C[C@@H](O)C=C1",
+      "formula": "C10H10O6",
+      "heavy_atoms": "16",
+      "sources": "public_chemical_structure_rdkit_verified"
+    }
+  ]
+}

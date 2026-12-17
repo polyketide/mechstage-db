@@ -1,0 +1,80 @@
+name: publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install RDKit for 2D SVG & atom-map coordinate generation
+        run: python -m pip install --upgrade pip && pip install --quiet rdkit
+      - name: Build static portal & 1378 interactive SVG mechanism pages
+        run: python3 tools/build_site.py --out ./site
+      - name: Verify zero broken internal links inside ./site
+        run: |
+          python3 - <<'PY'
+          import re
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import unquote
+
+          root = Path("./site").resolve()
+          class P(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.links = []
+              def handle_starttag(self, tag, attrs):
+                  for k, v in attrs:
+                      if k in ("href", "src") and v:
+                          self.links.append(v)
+
+          broken = ext = db_pages = 0
+          for fp in sorted(root.rglob("*.html")):
+              txt = fp.read_text(encoding="utf-8")
+              p = P()
+              p.feed(txt)
+              for href in p.links:
+                  if href.startswith("#"):
+                      continue
+                  if re.match(r"^[a-zA-Z]+://", href):
+                      ext += 1
+                      continue
+                  rel = unquote(href.split("#", 1)[0].split("?", 1)[0])
+                  target = (fp.parent / rel).resolve()
+                  target.relative_to(root)
+                  if not target.exists():
+                      broken += 1
+              if '<script id="db"' in txt:
+                  db_pages += 1
+          assert db_pages == 1378 and broken == 0 and ext == 0, (db_pages, broken, ext)
+          print(f"Verified ./site: db_pages={db_pages}, broken={broken}, external={ext}")
+          PY
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

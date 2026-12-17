@@ -1,0 +1,39 @@
+{
+  "note": "Large upstream public reaction and natural-product databases omitted from this release archive due to size (>1.5 GB total).",
+  "upstream_counts_at_build": {
+    "rhea_reactions": 63431,
+    "enzymemap_reactions": 349458,
+    "metanetx_reactions": 83796,
+    "retrorules_templates": 43778,
+    "mibig_4_0_bgcs": 3013,
+    "mibig_4_0_compounds": 5443,
+    "npatlas_compounds": 36453,
+    "coconut_compounds": 738793
+  },
+  "public_upstream_resources": {
+    "Rhea": {
+      "url": "https://www.rhea-db.org/",
+      "license": "CC BY 4.0"
+    },
+    "EnzymeMap": {
+      "doi": "10.1038/s41597-023-02711-0"
+    },
+    "MetaNetX": {
+      "url": "https://www.metanetx.org/",
+      "license": "CC BY 4.0"
+    },
+    "RetroRules": {
+      "url": "https://retrorules.org/"
+    },
+    "MIBiG_4_0": {
+      "url": "https://mibig.secondarymetabolites.org/",
+      "license": "CC BY 4.0"
+    },
+    "NP_Atlas": {
+      "url": "https://www.npatlas.org/"
+    },
+    "COCONUT": {
+      "url": "https://coconut.naturalproducts.net/"
+    }
+  }
+}

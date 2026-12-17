@@ -1,0 +1,536 @@
+﻿reaction_id,case_id,cohort,step_id,hydrogen,carrier,site,assignment,validation_mode
+arch0001-S1,arch0001,canonical_archetypes,s01,101,Lys (methylamine model),203,proton_acceptor,concrete
+arch0001-S1,arch0001,canonical_archetypes,s04,150,His (imidazole model),205,proton_acceptor,concrete
+arch0001-S1,arch0001,canonical_archetypes,s06,101,Lys (methylamine model),203,proton_donor,concrete
+arch0002-S1,arch0002,canonical_archetypes,s01,120,A-H (imidazolium model),206,proton_donor,concrete
+arch0002-S1,arch0002,canonical_archetypes,s02,102,base (imidazole model),205,proton_acceptor,concrete
+arch0002-S1,arch0002,canonical_archetypes,s03,103,A-H (imidazolium model),206,proton_acceptor,concrete
+arch0002-S1,arch0002,canonical_archetypes,s03,102,base (imidazole model),205,proton_donor,concrete
+arch0003-S1,arch0003,canonical_archetypes,s02,102,enzyme base/acid (acetate model),210,proton_acceptor,concrete
+arch0003-S1,arch0003,canonical_archetypes,s03,102,enzyme base/acid (acetate model),210,proton_donor,concrete
+arch0004-S1,arch0004,canonical_archetypes,s01,110,Glu acid (acetic acid model),202,proton_donor,concrete
+arch0004-S1,arch0004,canonical_archetypes,s06,120,Glu acid (acetic acid model),202,proton_acceptor,concrete
+arch0005-S1,arch0005,canonical_archetypes,s01,101,Lys base (methylamine model),203,proton_acceptor,concrete
+arch0005-S1,arch0005,canonical_archetypes,s02,110,Glu acid (acetic acid model),202,proton_donor,concrete
+arch0006-S1,arch0006,canonical_archetypes,s01,101,Asp375 base (acetate model),210,proton_acceptor,concrete
+arch0006-S1,arch0006,canonical_archetypes,s01,120,His274 (imidazolium model),205,proton_donor,concrete
+arch0006-S1,arch0006,canonical_archetypes,s02,120,His274 (imidazolium model),205,proton_acceptor,concrete
+arch0006-S1,arch0006,canonical_archetypes,s02,121,His320 (imidazolium model),206,proton_donor,concrete
+arch0006-S1,arch0006,canonical_archetypes,s03,122,His320 (imidazolium model),206,proton_acceptor,concrete
+arch0006-S1,arch0006,canonical_archetypes,s04,122,His320 (imidazolium model),206,proton_donor,concrete
+arch0008-S1,arch0008,canonical_archetypes,s01,112,His (imidazole model),205,proton_acceptor,concrete
+arch0008-S1,arch0008,canonical_archetypes,s01,112,Ser (methanol model),204,proton_donor,concrete
+arch0008-S1,arch0008,canonical_archetypes,s02,112,His (imidazole model),205,proton_donor,concrete
+arch0008-S1,arch0008,canonical_archetypes,s03,122,His (imidazole model),205,proton_acceptor,concrete
+arch0008-S1,arch0008,canonical_archetypes,s04,122,His (imidazole model),205,proton_donor,concrete
+arch0009-S1,arch0009,canonical_archetypes,s01,107,His base (imidazole model),205,proton_acceptor,concrete
+arch0010-S1,arch0010,canonical_archetypes,s03,120,His (imidazolium model),206,proton_donor,concrete
+arch0010-S1,arch0010,canonical_archetypes,s04,130,His (imidazolium model),206,proton_acceptor,concrete
+enz0001-S1,enz0001,enzymology_open,s01,120,H-A 1 (imidazolium model),206,proton_donor,concrete
+enz0001-S1,enz0001,enzymology_open,s02,130,His base 1 (imidazole model),205,proton_acceptor,concrete
+enz0001-S1,enz0001,enzymology_open,s03,121,H-A 2 (imidazolium model),207,proton_donor,concrete
+enz0001-S1,enz0001,enzymology_open,s04,120,His base 2 (imidazole model),208,proton_acceptor,concrete
+enz0002-S1,enz0002,enzymology_open,s01,120,acid then:B (imidazolium model),205,proton_donor,concrete
+enz0002-S1,enz0002,enzymology_open,s02,111,base 1 (acetate model),210,proton_acceptor,concrete
+enz0002-S1,enz0002,enzymology_open,s03,122,acid 2 (imidazolium model),206,proton_donor,concrete
+enz0002-S1,enz0002,enzymology_open,s05,140,acid then:B (imidazolium model),205,proton_acceptor,concrete
+enz0002-S1,enz0002,enzymology_open,s06,123,H-A for the aldol (imidazolium model),207,proton_donor,concrete
+enz0002-S1,enz0002,enzymology_open,s08,120,acid 2 (imidazolium model),206,proton_acceptor,concrete
+enz0002-S1,enz0002,enzymology_open,s09,120,acid 2 (imidazolium model),206,proton_donor,concrete
+enz0002-S1,enz0002,enzymology_open,s10,122,base 2 (acetate model),211,proton_acceptor,concrete
+enz0003-S1,enz0003,enzymology_open,s02,120,H-A (imidazolium model),206,proton_donor,concrete
+enz0003-S1,enz0003,enzymology_open,s03,130,:B / H-A (acetate model),210,proton_acceptor,concrete
+enz0003-S1,enz0003,enzymology_open,s03,130,His (imidazole model; phospho-His carrier),252,proton_donor,concrete
+enz0003-S1,enz0003,enzymology_open,s04,130,:B / H-A (acetate model),210,proton_donor,concrete
+enz0004-S1,enz0004,enzymology_open,s01,116,:B (imidazole model),205,proton_acceptor,concrete
+enz0004-S1,enz0004,enzymology_open,s02,120,H-A (imidazolium model),206,proton_donor,concrete
+enz0005-S1,enz0005,enzymology_open,s01,110,Cys (methanethiol model),210,proton_donor,concrete
+enz0005-S1,enz0005,enzymology_open,s01,111,Cys (methanethiol model),210,proton_acceptor,concrete
+enz0005-S1,enz0005,enzymology_open,s01,111,O-H partner (acetic acid model),202,proton_donor,concrete
+enz0005-S1,enz0005,enzymology_open,s02,102,Glu (acetate model),211,proton_acceptor,concrete
+enz0006-S1,enz0006,enzymology_open,s01,101,B: (imidazole model),205,proton_acceptor,concrete
+enz0006-S1,enz0006,enzymology_open,s01,120,A-H / Mg2+ (imidazolium model),206,proton_donor,concrete
+enz0006-S1,enz0006,enzymology_open,s02,101,B: (imidazole model),205,proton_donor,concrete
+enz0008-S1,enz0008,enzymology_open,s06,120,H-A (imidazolium model),206,proton_donor,concrete
+enz0009-S1,enz0009,enzymology_open,s01,101,His (imidazole model),205,proton_acceptor,concrete
+enz0009-S1,enz0009,enzymology_open,s02,120,base for water (acetate model),210,proton_acceptor,concrete
+enz0009-S1,enz0009,enzymology_open,s03,101,His (imidazole model),205,proton_donor,concrete
+enz0009-S1,enz0009,enzymology_open,s04,121,His (imidazole model),205,proton_acceptor,concrete
+enz0009-S1,enz0009,enzymology_open,s05,120,base for water (acetate model),210,proton_donor,concrete
+enz0010-S1,enz0010,enzymology_open,s01,130,B: (imidazole model),205,proton_acceptor,concrete
+enz0010-S1,enz0010,enzymology_open,s01,120,A-H (imidazolium model),206,proton_donor,concrete
+enz0010-S1,enz0010,enzymology_open,s02,130,B: (imidazole model),205,proton_donor,concrete
+enz0011-S1,enz0011,enzymology_open,s01,111,H-A of step 1 (acetic acid model),202,proton_donor,concrete
+enz0011-S1,enz0011,enzymology_open,s02,120,B: of step 2 / H-A of step 5 (acetate model),211,proton_acceptor,concrete
+enz0011-S1,enz0011,enzymology_open,s02,120,Cys146 (methanethiol model),210,proton_donor,concrete
+enz0011-S1,enz0011,enzymology_open,s02,121,H-A of step 2 / B: of step 3 (imidazolium model),206,proton_donor,concrete
+enz0011-S1,enz0011,enzymology_open,s03,121,H-A of step 2 / B: of step 3 (imidazolium model),206,proton_acceptor,concrete
+enz0011-S1,enz0011,enzymology_open,s04,101,B: of step 4 (acetate model),212,proton_acceptor,concrete
+enz0011-S1,enz0011,enzymology_open,s04,122,H-A of step 4 (acetic acid model),213,proton_donor,concrete
+enz0011-S1,enz0011,enzymology_open,s05,122,B: of step 5 (imidazole model),207,proton_acceptor,concrete
+enz0011-S1,enz0011,enzymology_open,s05,120,B: of step 2 / H-A of step 5 (acetate model),211,proton_donor,concrete
+enz0012-S1,enz0012,enzymology_open,s02,101,base (imidazole model; not named in the book),205,proton_acceptor,concrete
+enz0012-S1,enz0012,enzymology_open,s02,120,acid (imidazolium model; not named in the book),206,proton_donor,concrete
+enz0013-S1,enz0013,enzymology_open,s01,101,Cys thiyl radical (methanethiyl model),210,proton_acceptor,concrete
+enz0013-S1,enz0013,enzymology_open,s01,101,Cys thiyl radical (methanethiyl model),210,proton_acceptor,concrete
+enz0013-S1,enz0013,enzymology_open,s02,121,"Cys pair, proton donor (methanethiol model)",221,proton_donor,concrete
+enz0013-S1,enz0013,enzymology_open,s03,103,Glu base (acetate model),230,proton_acceptor,concrete
+enz0013-S1,enz0013,enzymology_open,s04,120,"Cys pair, H-atom donor (methanethiol model)",220,proton_donor,concrete
+enz0013-S1,enz0013,enzymology_open,s04,120,"Cys pair, H-atom donor (methanethiol model)",220,proton_donor,concrete
+enz0013-S1,enz0013,enzymology_open,s05,103,Glu base (acetate model),230,proton_donor,concrete
+enz0013-S1,enz0013,enzymology_open,s06,101,Cys thiyl radical (methanethiyl model),210,proton_donor,concrete
+enz0013-S1,enz0013,enzymology_open,s06,101,Cys thiyl radical (methanethiyl model),210,proton_donor,concrete
+enz0015-S1,enz0015,enzymology_open,s01,120,Lys (methylammonium model),203,proton_donor,concrete
+enz0017-S1,enz0017,enzymology_open,s05,102,B: (unnamed base; acetate model),210,proton_acceptor,concrete
+enz0018-S1,enz0018,enzymology_open,s03,102,B: (unnamed base; acetate model),210,proton_acceptor,concrete
+enz0018-S1,enz0018,enzymology_open,s03,110,A-H (unnamed acid; acetic acid model),202,proton_donor,concrete
+enz0019-S1,enz0019,enzymology_open,s01,110,A-H (unnamed acid; acetic acid model),202,proton_donor,concrete
+enz0019-S1,enz0019,enzymology_open,s06,120,A-H (unnamed acid; acetic acid model),202,proton_acceptor,concrete
+enz0020-S1,enz0020,enzymology_open,s01,101,B: (unnamed base; acetate model),210,proton_acceptor,concrete
+enz0020-S1,enz0020,enzymology_open,s02,110,A-H (unnamed acid; acetic acid model),202,proton_donor,concrete
+enz0021-S1,enz0021,enzymology_open,s01,101,Glu base (acetate model),210,proton_acceptor,concrete
+enz0021-S1,enz0021,enzymology_open,s01,120,His acid (imidazolium model),205,proton_donor,concrete
+enz0021-S1,enz0021,enzymology_open,s02,101,Glu base (acetate model),210,proton_donor,concrete
+enz0021-S1,enz0021,enzymology_open,s02,102,His acid (imidazolium model),205,proton_acceptor,concrete
+enz0022-S1,enz0022,enzymology_open,s01,120,acid 1 (imidazolium model),205,proton_donor,concrete
+enz0022-S1,enz0022,enzymology_open,s02,111,base (acetate model),210,proton_acceptor,concrete
+enz0022-S1,enz0022,enzymology_open,s03,122,acid 2 (imidazolium model),206,proton_donor,concrete
+enz0022-S1,enz0022,enzymology_open,s05,104,acid 1 (imidazolium model),205,proton_acceptor,concrete
+enz0022-S1,enz0022,enzymology_open,s06,111,base (acetate model),210,proton_donor,concrete
+enz0022-S1,enz0022,enzymology_open,s08,120,base (acetate model),210,proton_acceptor,concrete
+enz0022-S1,enz0022,enzymology_open,s09,120,base (acetate model),210,proton_donor,concrete
+enz0022-S1,enz0022,enzymology_open,s10,122,acid 2 (imidazolium model),206,proton_acceptor,concrete
+enz0023-S1,enz0023,enzymology_open,s01,120,His (imidazolium model),206,proton_donor,concrete
+enz0023-S1,enz0023,enzymology_open,s02,120,His (imidazolium model),206,proton_acceptor,concrete
+enz0023-S1,enz0023,enzymology_open,s03,121,base (acetate model),210,proton_acceptor,concrete
+enz0024-S1,enz0024,enzymology_open,s01,150,base/acid 1 (imidazole model),205,proton_acceptor,concrete
+enz0024-S1,enz0024,enzymology_open,s02,150,base/acid 1 (imidazole model),205,proton_donor,concrete
+enz0024-S1,enz0024,enzymology_open,s04,120,acid 2 (imidazolium model),206,proton_donor,concrete
+enz0024-S1,enz0024,enzymology_open,s05,150,base/acid 1 (imidazole model),205,proton_acceptor,concrete
+enz0025-S1,enz0025,enzymology_open,s02,160,base 1 (acetate model),210,proton_acceptor,concrete
+enz0025-S1,enz0025,enzymology_open,s04,170,base 2 (acetate model),211,proton_acceptor,concrete
+enz0027-S1,enz0027,enzymology_open,s01,101,Ser642 base (methoxide model),204,proton_acceptor,concrete
+enz0027-S1,enz0027,enzymology_open,s01,120,His101 acid (imidazolium model),205,proton_donor,concrete
+enz0027-S1,enz0027,enzymology_open,s02,101,Ser642 base (methoxide model),204,proton_donor,concrete
+enz0027-S1,enz0027,enzymology_open,s02,120,His101 acid (imidazolium model),205,proton_acceptor,concrete
+enz0028-S1,enz0028,enzymology_open,s01,102,Lys base (methylamine model),203,proton_acceptor,concrete
+enz0028-S1,enz0028,enzymology_open,s03,102,Lys base (methylamine model),203,proton_donor,concrete
+enz0029-S1,enz0029,enzymology_open,s01,120,base/acid (imidazole model),205,proton_acceptor,concrete
+enz0029-S1,enz0029,enzymology_open,s02,120,base/acid (imidazole model),205,proton_donor,concrete
+enz0030-S1,enz0030,enzymology_open,s01,102,His base (imidazole model),205,proton_acceptor,concrete
+enz0031-S1,enz0031,enzymology_open,s02,180,base 1 (acetate model),210,proton_acceptor,concrete
+enz0031-S1,enz0031,enzymology_open,s04,170,base 2 (acetate model),211,proton_acceptor,concrete
+enz0032-S1,enz0032,enzymology_open,s01,190,base (acetate model),210,proton_acceptor,concrete
+enz0033-S1,enz0033,enzymology_open,s01,105,His base (imidazole model),205,proton_acceptor,concrete
+enz0033-S1,enz0033,enzymology_open,s02,120,acid (imidazolium model),206,proton_donor,concrete
+enz0034-S1,enz0034,enzymology_open,s01,120,base (acetate model),210,proton_acceptor,concrete
+enz0034-S1,enz0034,enzymology_open,s02,121,acid (imidazolium model),206,proton_donor,concrete
+enz0034-S1,enz0034,enzymology_open,s03,122,acid (imidazolium model),206,proton_acceptor,concrete
+enz0035-S1,enz0035,enzymology_open,s01,101,Lys (methylamine model),603,proton_acceptor,concrete
+enz0035-S1,enz0035,enzymology_open,s02,110,Glu acid (acetic acid model),202,proton_donor,concrete
+enz0035-S1,enz0035,enzymology_open,s03,101,Glu acid (acetic acid model),202,proton_acceptor,concrete
+enz0035-S1,enz0035,enzymology_open,s03,101,Lys (methylamine model),603,proton_donor,concrete
+enz0035-S1,enz0035,enzymology_open,s07,101,Glu acid (acetic acid model),202,proton_donor,concrete
+enz0035-S1,enz0035,enzymology_open,s08,122,Glu acid (acetic acid model),202,proton_acceptor,concrete
+enz0035-S1,enz0035,enzymology_open,s09,122,Glu acid (acetic acid model),202,proton_donor,concrete
+enz0035-S1,enz0035,enzymology_open,s10,123,Glu acid (acetic acid model),202,proton_acceptor,concrete
+enz0036-S1,enz0036,enzymology_open,s01,102,Glu base (acetate model),210,proton_acceptor,concrete
+enz0036-S1,enz0036,enzymology_open,s02,102,Glu base (acetate model),210,proton_donor,concrete
+enz0037-S1,enz0037,enzymology_open,s01,120,Glu144 base (acetate model),210,proton_acceptor,concrete
+enz0037-S1,enz0037,enzymology_open,s02,122,Glu164 acid (acetic acid model),211,proton_donor,concrete
+enz0038-S1,enz0038,enzymology_open,s01,110,Glu (acetic acid model),202,proton_donor,concrete
+enz0038-S1,enz0038,enzymology_open,s02,110,Glu (acetic acid model),202,proton_acceptor,concrete
+enz0038-S1,enz0038,enzymology_open,s04,110,Glu (acetic acid model),202,proton_donor,concrete
+enz0039-S1,enz0039,enzymology_open,s01,101,base 1 (acetate model),210,proton_acceptor,concrete
+enz0039-S1,enz0039,enzymology_open,s05,192,base 2 (acetate model),211,proton_acceptor,concrete
+enz0039-S1,enz0039,enzymology_open,s06,105,lyase base (imidazole model),205,proton_acceptor,concrete
+enz0039-S1,enz0039,enzymology_open,s07,120,lyase acid (imidazolium model),206,proton_donor,concrete
+enz0040-S1,enz0040,enzymology_open,s01,150,base/acid 1 (imidazole model),205,proton_acceptor,concrete
+enz0040-S1,enz0040,enzymology_open,s02,150,base/acid 1 (imidazole model),205,proton_donor,concrete
+enz0040-S1,enz0040,enzymology_open,s04,120,acid 2 (imidazolium model),206,proton_donor,concrete
+enz0040-S1,enz0040,enzymology_open,s05,150,base/acid 1 (imidazole model),205,proton_acceptor,concrete
+enz0041-S1,enz0041,enzymology_open,s01,171,base 207 (imidazole model),207,proton_acceptor,concrete
+enz0041-S1,enz0041,enzymology_open,s02,171,base 207 (imidazole model),207,proton_donor,concrete
+enz0041-S1,enz0041,enzymology_open,s03,110,acid 202 (acetic acid model),202,proton_donor,concrete
+enz0041-S1,enz0041,enzymology_open,s04,160,base 210 (acetate model),210,proton_acceptor,concrete
+enz0041-S1,enz0041,enzymology_open,s05,120,acid 205 (imidazolium model),205,proton_donor,concrete
+enz0041-S1,enz0041,enzymology_open,s07,103,base 211 (acetate model),211,proton_acceptor,concrete
+enz0041-S1,enz0041,enzymology_open,s08,121,acid 206 (imidazolium model),206,proton_donor,concrete
+enz0041-S1,enz0041,enzymology_open,s09,161,base 207 (imidazole model),207,proton_acceptor,concrete
+enz0041-S1,enz0041,enzymology_open,s10,130,acid 205 (imidazolium model),205,proton_acceptor,concrete
+enz0041-S1,enz0041,enzymology_open,s10,160,base 210 (acetate model),210,proton_donor,concrete
+enz0041-S1,enz0041,enzymology_open,s11,104,base 210 (acetate model),210,proton_acceptor,concrete
+enz0041-S1,enz0041,enzymology_open,s12,103,base 211 (acetate model),211,proton_donor,concrete
+enz0041-S1,enz0041,enzymology_open,s13,162,acid 206 (imidazolium model),206,proton_acceptor,concrete
+enz0041-S1,enz0041,enzymology_open,s14,130,acid 205 (imidazolium model),205,proton_donor,concrete
+enz0042-S1,enz0042,enzymology_open,s01,120,acid/base (imidazolium model),205,proton_donor,concrete
+enz0042-S1,enz0042,enzymology_open,s02,120,acid/base (imidazolium model),205,proton_acceptor,concrete
+enz0042-S1,enz0042,enzymology_open,s03,120,acid/base (imidazolium model),205,proton_donor,concrete
+enz0042-S1,enz0042,enzymology_open,s04,141,acid/base (imidazolium model),205,proton_acceptor,concrete
+enz0043-S1,enz0043,enzymology_open,s01,110,Asp acid (acetic acid model),202,proton_donor,concrete
+enz0043-S1,enz0043,enzymology_open,s10,109,base (imidazole model),205,proton_acceptor,concrete
+lm0002-S2,lm0002,literature_mechanisms,s04,19,ammonium,20,proton_donor,concrete
+lm0003-S1,lm0003,literature_mechanisms,s01,4,unknown,42,proton_donor,query_carrier
+lm0004-S1,lm0004,literature_mechanisms,s06,17,unknown,20,proton_donor,query_carrier
+lm0004-S1,lm0004,literature_mechanisms,s07,19,unknown,21,proton_acceptor,query_carrier
+lm0005-S2,lm0005,literature_mechanisms,s06,30,unknown,32,proton_donor,query_carrier
+lm0005-S2,lm0005,literature_mechanisms,s06,31,unknown,33,proton_donor,query_carrier
+lm0006-S1,lm0006,literature_mechanisms,s04,7,unknown,12,proton_acceptor,query_carrier
+lm0006-S1,lm0006,literature_mechanisms,s06,7,unknown,12,proton_acceptor,query_carrier
+lm0007-S2,lm0007,literature_mechanisms,s04,30,aq_HCl,31,proton_donor,concrete
+lm0008-S1,lm0008,literature_mechanisms,s01,4,unknown,17,proton_donor,query_carrier
+lm0008-S1,lm0008,literature_mechanisms,s03,6,unknown,18,proton_acceptor,query_carrier
+lm0008-S1,lm0008,literature_mechanisms,s04,6,unknown,18,proton_donor,query_carrier
+lm0008-S1,lm0008,literature_mechanisms,s07,11,unknown,19,proton_donor,query_carrier
+lm0008-S1,lm0008,literature_mechanisms,s08,12,unknown,20,proton_donor,query_carrier
+lm0008-S1,lm0008,literature_mechanisms,s10,4,unknown,17,proton_acceptor,query_carrier
+lm0008-S1,lm0008,literature_mechanisms,s11,4,unknown,17,proton_donor,query_carrier
+lm0008-S1,lm0008,literature_mechanisms,s11,6,unknown,18,proton_acceptor,query_carrier
+lm0008-S1,lm0008,literature_mechanisms,s12,6,unknown,18,proton_donor,query_carrier
+lm0008-S1,lm0008,literature_mechanisms,s14,16,unknown,21,proton_donor,query_carrier
+lm0008-S1,lm0008,literature_mechanisms,s14,14,unknown,22,proton_acceptor,query_carrier
+lm0008-S1,lm0008,literature_mechanisms,s16,15,unknown,23,proton_acceptor,query_carrier
+lm0010-S1,lm0010,literature_mechanisms,s01,11,acetate,15,proton_donor,concrete
+lm0010-S1,lm0010,literature_mechanisms,s02,12,acetate,19,proton_acceptor,concrete
+lm0011-S1,lm0011,literature_mechanisms,s03,16,hydroxide,29,proton_donor,concrete
+lm0011-S1,lm0011,literature_mechanisms,s05,17,hydroxide,30,proton_acceptor,concrete
+lm0011-S1,lm0011,literature_mechanisms,s07,27,hydroxide,31,proton_acceptor,concrete
+lm0013-S1,lm0013,literature_mechanisms,s01,10,bisulfate,12,proton_donor,concrete
+lm0013-S1,lm0013,literature_mechanisms,s03,10,bisulfate,12,proton_acceptor,concrete
+lm0013-S1,lm0013,literature_mechanisms,s04,10,bisulfate,12,proton_donor,concrete
+lm0013-S1,lm0013,literature_mechanisms,s04,11,bisulfate,17,proton_acceptor,concrete
+lm0014-S1,lm0014,literature_mechanisms,s11,41,unknown,42,proton_donor,query_carrier
+lm0014-S1,lm0014,literature_mechanisms,s12,40,unknown,43,proton_acceptor,query_carrier
+lm0018-S2,lm0018,literature_mechanisms,s07,31,aq_HCl,33,proton_donor,concrete
+lm0018-S2,lm0018,literature_mechanisms,s07,32,aq_HCl,35,proton_donor,concrete
+lm0018-S3,lm0018,literature_mechanisms,s09,33,hydroxide,34,proton_donor,concrete
+lm0018-S3,lm0018,literature_mechanisms,s09,31,hydroxide,35,proton_acceptor,concrete
+lm0020-S2,lm0020,literature_mechanisms,s02,12,water,13,proton_donor,concrete
+lm0020-S3,lm0020,literature_mechanisms,s03,13,unknown,17,proton_donor,query_carrier
+lm0020-S3,lm0020,literature_mechanisms,s06,15,unknown,18,proton_acceptor,query_carrier
+lm0020-S3,lm0020,literature_mechanisms,s07,15,unknown,18,proton_donor,query_carrier
+lm0020-S3,lm0020,literature_mechanisms,s09,16,unknown,19,proton_acceptor,query_carrier
+lm0021-S2,lm0021,literature_mechanisms,s05,22,unknown,23,proton_donor,query_carrier
+lm0022-S2,lm0022,literature_mechanisms,s06,23,methoxide,24,proton_donor,concrete
+lm0023-S1,lm0023,literature_mechanisms,s05,16,tfa,38,proton_acceptor,concrete
+lm0025-S1,lm0025,literature_mechanisms,s01,20,water,32,proton_donor,concrete
+lm0029-S1,lm0029,literature_mechanisms,s01,3,ethanol,21,proton_donor,concrete
+lm0029-S1,lm0029,literature_mechanisms,s03,7,ethanol,24,proton_acceptor,concrete
+lm0029-S1,lm0029,literature_mechanisms,s04,7,ethanol,24,proton_donor,concrete
+lm0029-S1,lm0029,literature_mechanisms,s06,19,ethanol,27,proton_donor,concrete
+lm0029-S1,lm0029,literature_mechanisms,s07,20,ethanol,30,proton_acceptor,concrete
+lm0029-S1,lm0029,literature_mechanisms,s09,19,ethanol,27,proton_acceptor,concrete
+lm0030-S1,lm0030,literature_mechanisms,s03,12,ethanol,17,proton_acceptor,concrete
+lm0030-S1,lm0030,literature_mechanisms,s04,12,ethanol,17,proton_donor,concrete
+lm0030-S1,lm0030,literature_mechanisms,s07,16,ethanol,20,proton_acceptor,concrete
+lm0031-S2,lm0031,literature_mechanisms,s02,12,water,13,proton_donor,concrete
+lm0031-S3,lm0031,literature_mechanisms,s03,13,unknown,17,proton_donor,query_carrier
+lm0031-S3,lm0031,literature_mechanisms,s05,15,unknown,18,proton_acceptor,query_carrier
+lm0031-S3,lm0031,literature_mechanisms,s06,15,unknown,18,proton_donor,query_carrier
+lm0031-S3,lm0031,literature_mechanisms,s08,16,unknown,19,proton_acceptor,query_carrier
+lm0034-S1,lm0034,literature_mechanisms,s05,40,bisulfate,41,proton_acceptor,concrete
+lm0036-S1,lm0036,literature_mechanisms,s06,7,triethylamine,51,proton_acceptor,concrete
+lm0036-S1,lm0036,literature_mechanisms,s07,50,triethylamine,58,proton_donor,concrete
+lm0037-S1,lm0037,literature_mechanisms,s03,20,unknown,21,proton_acceptor,query_carrier
+lm0038-S2,lm0038,literature_mechanisms,s05,26,unknown,27,proton_donor,query_carrier
+lm0039-S1,lm0039,literature_mechanisms,s01,9,acetate,16,proton_donor,concrete
+lm0039-S1,lm0039,literature_mechanisms,s04,13,acetate,20,proton_acceptor,concrete
+lm0039-S1,lm0039,literature_mechanisms,s05,13,acetate,20,proton_donor,concrete
+lm0039-S1,lm0039,literature_mechanisms,s06,14,acetate,24,proton_acceptor,concrete
+lm0040-S1,lm0040,literature_mechanisms,s05,20,unknown,24,proton_acceptor,query_carrier
+lm0040-S1,lm0040,literature_mechanisms,s08,22,unknown,25,proton_acceptor,query_carrier
+lm0040-S1,lm0040,literature_mechanisms,s09,22,unknown,25,proton_donor,query_carrier
+lm0040-S1,lm0040,literature_mechanisms,s11,23,unknown,26,proton_acceptor,query_carrier
+lm0041-S1,lm0041,literature_mechanisms,s01,12,hydroxide,34,proton_donor,concrete
+lm0041-S1,lm0041,literature_mechanisms,s01,10,hydroxide,35,proton_acceptor,concrete
+lm0041-S1,lm0041,literature_mechanisms,s02,10,hydroxide,35,proton_donor,concrete
+lm0041-S1,lm0041,literature_mechanisms,s02,11,hydroxide,36,proton_acceptor,concrete
+lm0041-S1,lm0041,literature_mechanisms,s03,11,hydroxide,36,proton_donor,concrete
+lm0041-S1,lm0041,literature_mechanisms,s08,31,hydroxide,37,proton_acceptor,concrete
+lm0041-S1,lm0041,literature_mechanisms,s10,31,hydroxide,37,proton_donor,concrete
+lm0041-S1,lm0041,literature_mechanisms,s10,32,hydroxide,38,proton_acceptor,concrete
+lm0041-S1,lm0041,literature_mechanisms,s12,32,hydroxide,38,proton_donor,concrete
+lm0041-S1,lm0041,literature_mechanisms,s12,33,hydroxide,39,proton_acceptor,concrete
+lm0044-S1,lm0044,literature_mechanisms,s01,5,bisulfate,25,proton_donor,concrete
+lm0044-S1,lm0044,literature_mechanisms,s03,17,bisulfate,30,proton_acceptor,concrete
+lm0044-S1,lm0044,literature_mechanisms,s04,17,bisulfate,30,proton_donor,concrete
+lm0044-S1,lm0044,literature_mechanisms,s04,18,bisulfate,35,proton_acceptor,concrete
+lm0046-S1,lm0046,literature_mechanisms,s01,11,aq_HCl,20,proton_donor,concrete
+lm0046-S1,lm0046,literature_mechanisms,s01,12,aq_HCl,22,proton_donor,concrete
+lm0048-S1,lm0048,literature_mechanisms,s07,23,unknown,28,proton_donor,query_carrier
+lm0048-S1,lm0048,literature_mechanisms,s08,25,unknown,29,proton_donor,query_carrier
+lm0048-S1,lm0048,literature_mechanisms,s09,23,unknown,28,proton_acceptor,query_carrier
+lm0048-S1,lm0048,literature_mechanisms,s09,26,unknown,30,proton_acceptor,query_carrier
+lm0048-S1,lm0048,literature_mechanisms,s10,26,unknown,30,proton_donor,query_carrier
+lm0048-S1,lm0048,literature_mechanisms,s12,27,unknown,31,proton_acceptor,query_carrier
+lm0054-S1,lm0054,literature_mechanisms,s04,18,unknown,25,proton_acceptor,query_carrier
+lm0057-S1,lm0057,literature_mechanisms,s01,12,unknown,32,proton_donor,query_carrier
+lm0057-S1,lm0057,literature_mechanisms,s05,31,unknown,33,proton_acceptor,query_carrier
+lm0058-S2,lm0058,literature_mechanisms,s09,90,water,91,proton_donor,concrete
+lm0059-S1,lm0059,literature_mechanisms,s06,41,water,43,proton_acceptor,concrete
+lm0059-S1,lm0059,literature_mechanisms,s07,42,water,44,proton_acceptor,concrete
+lm0060-S1,lm0060,literature_mechanisms,s05,40,bisulfate,56,proton_acceptor,concrete
+lm0060-S1,lm0060,literature_mechanisms,s07,31,bisulfate,61,proton_acceptor,concrete
+lm0062-S1,lm0062,literature_mechanisms,s06,30,unknown,42,proton_donor,query_carrier
+lm0063-S1,lm0063,literature_mechanisms,s01,16,tfa,40,proton_donor,concrete
+lm0063-S1,lm0063,literature_mechanisms,s04,16,tfa,40,proton_acceptor,concrete
+lm0064-S1,lm0064,literature_mechanisms,s01,8,tosylate,15,proton_donor,concrete
+lm0064-S1,lm0064,literature_mechanisms,s03,9,tosylate,26,proton_acceptor,concrete
+lm0064-S1,lm0064,literature_mechanisms,s04,9,tosylate,26,proton_donor,concrete
+lm0064-S1,lm0064,literature_mechanisms,s07,14,tosylate,37,proton_acceptor,concrete
+lm0067-S1,lm0067,literature_mechanisms,s03,20,water,22,proton_donor,concrete
+lm0067-S1,lm0067,literature_mechanisms,s04,21,water,23,proton_acceptor,concrete
+lm0070-S1,lm0070,literature_mechanisms,s01,40,tosylate,42,proton_donor,concrete
+lm0070-S1,lm0070,literature_mechanisms,s03,41,tosylate,53,proton_acceptor,concrete
+lm0071-S1,lm0071,literature_mechanisms,s01,25,formate,42,proton_donor,concrete
+lm0071-S1,lm0071,literature_mechanisms,s03,33,formate,45,proton_donor,concrete
+lm0071-S1,lm0071,literature_mechanisms,s05,34,formate,48,proton_acceptor,concrete
+lm0071-S1,lm0071,literature_mechanisms,s08,41,formate,51,proton_acceptor,concrete
+lm0072-S1,lm0072,literature_mechanisms,s02,19,unknown,23,proton_acceptor,query_carrier
+lm0072-S1,lm0072,literature_mechanisms,s07,21,unknown,24,proton_acceptor,query_carrier
+lm0072-S1,lm0072,literature_mechanisms,s08,21,unknown,24,proton_donor,query_carrier
+lm0072-S1,lm0072,literature_mechanisms,s10,22,unknown,25,proton_acceptor,query_carrier
+lm0075-S2,lm0075,literature_mechanisms,s11,29,aq_HCl,33,proton_donor,concrete
+lm0075-S2,lm0075,literature_mechanisms,s13,32,aq_HCl,35,proton_acceptor,concrete
+lm0082-S1,lm0082,literature_mechanisms,s08,20,water,21,proton_donor,concrete
+lm0082-S1,lm0082,literature_mechanisms,s08,19,water,22,proton_acceptor,concrete
+lm0085-S1,lm0085,literature_mechanisms,s01,18,acetate,53,proton_donor,concrete
+lm0085-S1,lm0085,literature_mechanisms,s03,17,acetate,57,proton_acceptor,concrete
+lm0085-S1,lm0085,literature_mechanisms,s04,17,acetate,57,proton_donor,concrete
+lm0085-S1,lm0085,literature_mechanisms,s04,18,acetate,53,proton_acceptor,concrete
+lm0085-S1,lm0085,literature_mechanisms,s05,18,acetate,53,proton_donor,concrete
+lm0085-S1,lm0085,literature_mechanisms,s07,52,acetate,61,proton_acceptor,concrete
+lm0090-S1,lm0090,literature_mechanisms,s03,16,water,44,proton_acceptor,concrete
+lm0091-S2,lm0091,literature_mechanisms,s04,40,unknown,41,proton_donor,query_carrier
+lm0097-S2,lm0097,literature_mechanisms,s02,20,methanol,22,proton_donor,concrete
+lm0097-S2,lm0097,literature_mechanisms,s02,21,methanol,24,proton_donor,concrete
+lm0097-S3,lm0097,literature_mechanisms,s03,22,methanol,28,proton_donor,concrete
+lm0097-S3,lm0097,literature_mechanisms,s05,26,methanol,30,proton_acceptor,concrete
+lm0097-S3,lm0097,literature_mechanisms,s06,26,methanol,30,proton_donor,concrete
+lm0097-S3,lm0097,literature_mechanisms,s08,27,methanol,32,proton_acceptor,concrete
+lm0097-S3,lm0097,literature_mechanisms,s09,27,methanol,32,proton_donor,concrete
+lm0097-S4,lm0097,literature_mechanisms,s10,30,methanol,31,proton_acceptor,concrete
+lm0098-S1,lm0098,literature_mechanisms,s02,31,carbonate,71,proton_acceptor,concrete
+lm0099-S1,lm0099,literature_mechanisms,s01,11,HBr,16,proton_donor,concrete
+lm0103-S2,lm0103,literature_mechanisms,s05,20,unknown,21,proton_donor,query_carrier
+lm0107-S2,lm0107,literature_mechanisms,s02,20,unknown,21,proton_donor,query_carrier
+lm0107-S3,lm0107,literature_mechanisms,s03,21,unknown,45,proton_donor,query_carrier
+lm0107-S4,lm0107,literature_mechanisms,s12,45,unknown,46,proton_donor,query_carrier
+lm0108-S1,lm0108,literature_mechanisms,s07,40,methanol,41,proton_acceptor,concrete
+lm0112-S1,lm0112,literature_mechanisms,s01,20,bisulfate,31,proton_donor,concrete
+lm0112-S1,lm0112,literature_mechanisms,s04,30,bisulfate,36,proton_acceptor,concrete
+lm0116-S2,lm0116,literature_mechanisms,s02,14,unknown,15,proton_donor,query_carrier
+lm0116-S3,lm0116,literature_mechanisms,s03,14,unknown,24,proton_acceptor,query_carrier
+lm0116-S4,lm0116,literature_mechanisms,s08,24,unknown,25,proton_donor,query_carrier
+lm0117-S1,lm0117,literature_mechanisms,s03,31,unknown,32,proton_donor,query_carrier
+lm0117-S2,lm0117,literature_mechanisms,s04,32,unknown,33,proton_donor,query_carrier
+lm0117-S2,lm0117,literature_mechanisms,s04,31,unknown,34,proton_acceptor,query_carrier
+lm0118-S2,lm0118,literature_mechanisms,s10,30,unknown,31,proton_donor,query_carrier
+lm0121-S1,lm0121,literature_mechanisms,s01,20,unknown,33,proton_donor,query_carrier
+lm0121-S1,lm0121,literature_mechanisms,s06,32,unknown,34,proton_acceptor,query_carrier
+lm0122-S1,lm0122,literature_mechanisms,s06,40,unknown,46,proton_donor,query_carrier
+lm0122-S1,lm0122,literature_mechanisms,s07,41,unknown,47,proton_donor,query_carrier
+lm0122-S1,lm0122,literature_mechanisms,s10,44,unknown,48,proton_acceptor,query_carrier
+lm0122-S1,lm0122,literature_mechanisms,s12,45,unknown,49,proton_donor,query_carrier
+lm0122-S1,lm0122,literature_mechanisms,s12,40,unknown,46,proton_acceptor,query_carrier
+lm0123-S1,lm0123,literature_mechanisms,s03,30,unknown,33,proton_donor,query_carrier
+lm0123-S1,lm0123,literature_mechanisms,s03,9,unknown,34,proton_acceptor,query_carrier
+lm0123-S1,lm0123,literature_mechanisms,s06,31,unknown,35,proton_donor,query_carrier
+lm0123-S1,lm0123,literature_mechanisms,s07,32,unknown,36,proton_acceptor,query_carrier
+lm0123-S1,lm0123,literature_mechanisms,s08,32,unknown,36,proton_donor,query_carrier
+lm0123-S1,lm0123,literature_mechanisms,s08,31,unknown,35,proton_acceptor,query_carrier
+lm0125-S2,lm0125,literature_mechanisms,s02,12,aq_HCl,13,proton_donor,concrete
+lm0125-S3,lm0125,literature_mechanisms,s03,13,unknown,14,proton_donor,query_carrier
+lm0125-S3,lm0125,literature_mechanisms,s05,12,unknown,15,proton_acceptor,query_carrier
+lm0128-S1,lm0128,literature_mechanisms,s06,44,acetate,45,proton_donor,concrete
+lm0128-S1,lm0128,literature_mechanisms,s08,44,acetate,45,proton_acceptor,concrete
+lm0138-S1,lm0138,literature_mechanisms,s01,18,methanol,32,proton_donor,concrete
+lm0138-S1,lm0138,literature_mechanisms,s03,21,methanol,34,proton_acceptor,concrete
+lm0138-S1,lm0138,literature_mechanisms,s04,21,methanol,34,proton_donor,concrete
+lm0138-S1,lm0138,literature_mechanisms,s07,24,methanol,36,proton_acceptor,concrete
+lm0138-S1,lm0138,literature_mechanisms,s08,24,methanol,36,proton_donor,concrete
+lm0138-S1,lm0138,literature_mechanisms,s11,18,methanol,32,proton_acceptor,concrete
+lm0138-S1,lm0138,literature_mechanisms,s12,18,methanol,32,proton_donor,concrete
+lm0138-S1,lm0138,literature_mechanisms,s14,21,methanol,34,proton_acceptor,concrete
+lm0139-S1,lm0139,literature_mechanisms,s03,20,unknown,21,proton_donor,query_carrier
+lm0139-S1,lm0139,literature_mechanisms,s03,19,unknown,22,proton_acceptor,query_carrier
+lm0140-S1,lm0140,literature_mechanisms,s04,18,HBr,20,proton_donor,concrete
+lm0146-S1,lm0146,literature_mechanisms,s04,14,unknown,35,proton_acceptor,query_carrier
+lm0146-S1,lm0146,literature_mechanisms,s07,16,unknown,36,proton_acceptor,query_carrier
+lm0148-S1,lm0148,literature_mechanisms,s04,56,methanol,57,proton_acceptor,concrete
+lm0153-S2,lm0153,literature_mechanisms,s04,31,unknown,33,proton_donor,query_carrier
+lm0156-S1,lm0156,literature_mechanisms,s05,22,unknown,24,proton_acceptor,query_carrier
+lm0156-S1,lm0156,literature_mechanisms,s08,23,unknown,25,proton_acceptor,query_carrier
+lm0161-S1,lm0161,literature_mechanisms,s05,72,triethylamine,76,proton_donor,concrete
+lm0161-S1,lm0161,literature_mechanisms,s08,75,triethylamine,83,proton_acceptor,concrete
+lm0162-S1,lm0162,literature_mechanisms,s05,36,hydroxide,37,proton_donor,concrete
+lm0163-S1,lm0163,literature_mechanisms,s05,37,water,38,proton_donor,concrete
+lm0165-S1,lm0165,literature_mechanisms,s01,10,water,25,proton_donor,concrete
+lm0165-S1,lm0165,literature_mechanisms,s04,10,water,25,proton_acceptor,concrete
+lm0165-S2,lm0165,literature_mechanisms,s09,30,unknown,31,proton_donor,query_carrier
+lm0167-S2,lm0167,literature_mechanisms,s02,13,unknown,14,proton_donor,query_carrier
+lm0171-S2,lm0171,literature_mechanisms,s07,54,unknown,64,proton_donor,query_carrier
+lm0171-S2,lm0171,literature_mechanisms,s10,60,unknown,65,proton_acceptor,query_carrier
+lm0175-S1,lm0175,literature_mechanisms,s02,20,unknown,34,proton_acceptor,query_carrier
+lm0175-S1,lm0175,literature_mechanisms,s03,20,unknown,34,proton_donor,query_carrier
+lm0180-S1,lm0180,literature_mechanisms,s01,16,tfa,35,proton_donor,concrete
+lm0181-S2,lm0181,literature_mechanisms,s09,32,unknown,33,proton_donor,query_carrier
+lm0183-S2,lm0183,literature_mechanisms,s09,50,unknown,51,proton_donor,query_carrier
+lm0186-S1,lm0186,literature_mechanisms,s02,54,methoxide,91,proton_donor,concrete
+lm0186-S1,lm0186,literature_mechanisms,s04,71,methoxide,93,proton_acceptor,concrete
+lm0186-S1,lm0186,literature_mechanisms,s09,90,methoxide,95,proton_donor,concrete
+lm0186-S1,lm0186,literature_mechanisms,s09,82,methoxide,97,proton_acceptor,concrete
+lm0187-S1,lm0187,literature_mechanisms,s04,40,unknown,41,proton_acceptor,query_carrier
+lm0188-S1,lm0188,literature_mechanisms,s03,15,unknown,26,proton_acceptor,query_carrier
+lm0188-S1,lm0188,literature_mechanisms,s06,16,unknown,27,proton_acceptor,query_carrier
+lm0190-S1,lm0190,literature_mechanisms,s08,45,unknown,46,proton_acceptor,query_carrier
+lm0191-S1,lm0191,literature_mechanisms,s04,41,unknown,43,proton_acceptor,query_carrier
+lm0199-S1,lm0199,literature_mechanisms,s01,10,unknown,32,proton_donor,query_carrier
+lm0199-S1,lm0199,literature_mechanisms,s02,20,unknown,33,proton_acceptor,query_carrier
+lm0200-S1,lm0200,literature_mechanisms,s02,50,unknown,53,proton_acceptor,query_carrier
+lm0200-S1,lm0200,literature_mechanisms,s03,50,unknown,53,proton_donor,query_carrier
+lm0200-S1,lm0200,literature_mechanisms,s05,51,unknown,54,proton_acceptor,query_carrier
+lm0200-S1,lm0200,literature_mechanisms,s07,51,unknown,54,proton_donor,query_carrier
+lm0200-S1,lm0200,literature_mechanisms,s09,52,unknown,55,proton_acceptor,query_carrier
+lm0201-S2,lm0201,literature_mechanisms,s04,51,unknown,52,proton_donor,query_carrier
+lm0201-S3,lm0201,literature_mechanisms,s10,81,unknown,82,proton_acceptor,query_carrier
+lm0206-S2,lm0206,literature_mechanisms,s04,40,unknown,41,proton_donor,query_carrier
+lm0207-S2,lm0207,literature_mechanisms,s09,50,unknown,52,proton_donor,query_carrier
+lm0207-S2,lm0207,literature_mechanisms,s09,51,unknown,53,proton_donor,query_carrier
+lm0209-S1,lm0209,literature_mechanisms,s07,38,unknown,39,proton_acceptor,query_carrier
+lm0211-S1,lm0211,literature_mechanisms,s01,12,water,14,proton_donor,concrete
+lm0212-S2,lm0212,literature_mechanisms,s03,30,unknown,31,proton_donor,query_carrier
+lm0214-S2,lm0214,literature_mechanisms,s06,40,unknown,41,proton_donor,query_carrier
+lm0223-S2,lm0223,literature_mechanisms,s09,95,methanol,96,proton_donor,concrete
+lm0226-S2,lm0226,literature_mechanisms,s08,40,unknown,42,proton_donor,query_carrier
+lm0226-S2,lm0226,literature_mechanisms,s08,41,unknown,43,proton_donor,query_carrier
+lm0227-S2,lm0227,literature_mechanisms,s02,25,unknown,26,proton_donor,query_carrier
+lm0228-S1,lm0228,literature_mechanisms,s02,62,water,64,proton_donor,concrete
+lm0228-S2,lm0228,literature_mechanisms,s05,75,unknown,76,proton_donor,query_carrier
+lm0229-S1,lm0229,literature_mechanisms,s03,21,methanol,43,proton_acceptor,concrete
+lm0229-S1,lm0229,literature_mechanisms,s05,26,methanol,45,proton_acceptor,concrete
+lm0229-S1,lm0229,literature_mechanisms,s08,29,methanol,47,proton_acceptor,concrete
+lm0229-S1,lm0229,literature_mechanisms,s09,29,methanol,47,proton_donor,concrete
+lm0229-S1,lm0229,literature_mechanisms,s12,32,methanol,49,proton_acceptor,concrete
+lm0229-S1,lm0229,literature_mechanisms,s13,42,methanol,51,proton_acceptor,concrete
+lm0230-S2,lm0230,literature_mechanisms,s03,20,unknown,21,proton_donor,query_carrier
+lm0231-S2,lm0231,literature_mechanisms,s06,50,unknown,52,proton_donor,query_carrier
+lm0231-S2,lm0231,literature_mechanisms,s06,51,unknown,53,proton_donor,query_carrier
+lm0232-S4,lm0232,literature_mechanisms,s08,45,ethanol,46,proton_donor,concrete
+lm0234-S1,lm0234,literature_mechanisms,s03,50,unknown,94,proton_donor,query_carrier
+lm0234-S2,lm0234,literature_mechanisms,s10,94,unknown,95,proton_donor,query_carrier
+lm0239-S1,lm0239,literature_mechanisms,s07,40,unknown,42,proton_donor,query_carrier
+lm0239-S1,lm0239,literature_mechanisms,s09,41,unknown,43,proton_acceptor,query_carrier
+lm0244-S1,lm0244,literature_mechanisms,s04,35,ethanol,81,proton_donor,concrete
+lm0244-S1,lm0244,literature_mechanisms,s05,36,ethanol,84,proton_donor,concrete
+lm0244-S1,lm0244,literature_mechanisms,s07,43,ethanol,87,proton_acceptor,concrete
+lm0244-S1,lm0244,literature_mechanisms,s11,80,ethanol,90,proton_donor,concrete
+lm0246-S2,lm0246,literature_mechanisms,s05,27,methoxide,28,proton_donor,concrete
+lm0246-S4,lm0246,literature_mechanisms,s07,29,methoxide,30,proton_donor,concrete
+lm0248-S1,lm0248,literature_mechanisms,s01,27,triflate,66,proton_donor,concrete
+lm0248-S1,lm0248,literature_mechanisms,s05,61,triflate,74,proton_donor,concrete
+lm0248-S1,lm0248,literature_mechanisms,s08,65,triflate,82,proton_donor,concrete
+lm0251-S1,lm0251,literature_mechanisms,s07,40,water,41,proton_donor,concrete
+lm0252-S1,lm0252,literature_mechanisms,s04,52,methanol,53,proton_donor,concrete
+lm0254-S1,lm0254,literature_mechanisms,s02,3,unknown,23,proton_acceptor,query_carrier
+lm0255-S1,lm0255,literature_mechanisms,s09,95,carbonate,96,proton_acceptor,concrete
+lm0255-S2,lm0255,literature_mechanisms,s10,96,isopropanol,97,proton_donor,concrete
+lm0257-S2,lm0257,literature_mechanisms,s07,51,unknown,52,proton_donor,query_carrier
+lm0258-S2,lm0258,literature_mechanisms,s03,35,unknown,36,proton_donor,query_carrier
+lm0262-S2,lm0262,literature_mechanisms,s10,35,unknown,36,proton_donor,query_carrier
+lm0263-S1,lm0263,literature_mechanisms,s04,20,water,28,proton_donor,concrete
+lm0263-S1,lm0263,literature_mechanisms,s04,21,water,29,proton_donor,concrete
+lm0264-S1,lm0264,literature_mechanisms,s03,26,unknown,44,proton_acceptor,query_carrier
+lm0264-S1,lm0264,literature_mechanisms,s04,26,unknown,44,proton_donor,query_carrier
+lm0266-S2,lm0266,literature_mechanisms,s09,60,unknown,61,proton_donor,query_carrier
+lm0267-S2,lm0267,literature_mechanisms,s03,42,unknown,43,proton_donor,query_carrier
+lm0270-S2,lm0270,literature_mechanisms,s09,50,unknown,51,proton_donor,query_carrier
+lm0272-S1,lm0272,literature_mechanisms,s01,17,triflate,122,proton_donor,concrete
+lm0272-S1,lm0272,literature_mechanisms,s03,17,triflate,122,proton_acceptor,concrete
+lm0272-S1,lm0272,literature_mechanisms,s04,119,triflate,130,proton_donor,concrete
+lm0272-S1,lm0272,literature_mechanisms,s05,120,triflate,138,proton_donor,concrete
+lm0272-S1,lm0272,literature_mechanisms,s06,121,triflate,146,proton_acceptor,concrete
+lm0272-S1,lm0272,literature_mechanisms,s07,120,triflate,138,proton_acceptor,concrete
+lm0273-S1,lm0273,literature_mechanisms,s05,40,unknown,46,proton_donor,query_carrier
+lm0273-S1,lm0273,literature_mechanisms,s07,41,aq_HCl,47,proton_donor,query_carrier
+lm0275-S2,lm0275,literature_mechanisms,s05,60,unknown,61,proton_donor,query_carrier
+lm0280-S1,lm0280,literature_mechanisms,s02,21,water,41,proton_acceptor,concrete
+lm0280-S1,lm0280,literature_mechanisms,s03,21,water,41,proton_donor,concrete
+lm0280-S1,lm0280,literature_mechanisms,s03,22,water,42,proton_acceptor,concrete
+lm0280-S1,lm0280,literature_mechanisms,s04,22,water,42,proton_donor,concrete
+lm0280-S1,lm0280,literature_mechanisms,s06,40,water,43,proton_donor,concrete
+lm0280-S1,lm0280,literature_mechanisms,s06,22,water,42,proton_acceptor,concrete
+lm0282-S2,lm0282,literature_mechanisms,s07,90,unknown,91,proton_donor,query_carrier
+lm0283-S1,lm0283,literature_mechanisms,s06,50,acetate,55,proton_donor,concrete
+lm0288-S1,lm0288,literature_mechanisms,s02,34,unknown,36,proton_acceptor,query_carrier
+lm0288-S1,lm0288,literature_mechanisms,s03,35,unknown,37,proton_acceptor,query_carrier
+lm0294-S1,lm0294,literature_mechanisms,s06,38,unknown,47,proton_acceptor,query_carrier
+lm0294-S1,lm0294,literature_mechanisms,s08,40,unknown,48,proton_donor,query_carrier
+lm0294-S1,lm0294,literature_mechanisms,s08,41,unknown,49,proton_donor,query_carrier
+lm0294-S1,lm0294,literature_mechanisms,s08,42,unknown,50,proton_acceptor,query_carrier
+lm0294-S1,lm0294,literature_mechanisms,s11,46,unknown,51,proton_acceptor,query_carrier
+lm0295-S1,lm0295,literature_mechanisms,s01,11,unknown,21,proton_donor,query_carrier
+lm0295-S1,lm0295,literature_mechanisms,s08,20,unknown,22,proton_acceptor,query_carrier
+lm0301-S1,lm0301,literature_mechanisms,s03,41,unknown,43,proton_donor,query_carrier
+lm0301-S1,lm0301,literature_mechanisms,s05,41,unknown,43,proton_acceptor,query_carrier
+lm0302-S1,lm0302,literature_mechanisms,s04,50,unknown,51,proton_acceptor,query_carrier
+lm0302-S1,lm0302,literature_mechanisms,s05,50,unknown,51,proton_donor,query_carrier
+lm0304-S1,lm0304,literature_mechanisms,s01,10,ethanol,15,proton_donor,concrete
+lm0304-S1,lm0304,literature_mechanisms,s03,14,ethanol,18,proton_acceptor,concrete
+lm0304-S1,lm0304,literature_mechanisms,s04,14,ethanol,18,proton_donor,concrete
+lm0304-S1,lm0304,literature_mechanisms,s06,10,ethanol,15,proton_acceptor,concrete
+lmod0004-S1,lmod0004,literature_modern,s02,40,bicarbonate,51,proton_acceptor,query_carrier
+lmod0004-S1,lmod0004,literature_modern,s03,40,unknown,55,proton_donor,query_carrier
+lmod0005-S1,lmod0005,literature_modern,s06,51,unknown,53,proton_donor,query_carrier
+lmod0005-S1,lmod0005,literature_modern,s07,23,unknown,54,proton_acceptor,query_carrier
+lmod0005-S1,lmod0005,literature_modern,s08,50,unknown,55,proton_acceptor,query_carrier
+lmod0005-S1,lmod0005,literature_modern,s09,50,unknown,55,proton_donor,query_carrier
+lmod0005-S1,lmod0005,literature_modern,s11,52,unknown,56,proton_donor,query_carrier
+lmod0005-S1,lmod0005,literature_modern,s12,51,unknown,53,proton_acceptor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s01,10,carbonate,91,proton_acceptor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s06,85,unknown,95,proton_donor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s07,21,carbonate,96,proton_acceptor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s08,21,unknown,100,proton_donor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s09,85,carbonate,101,proton_acceptor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s10,11,carbonate,105,proton_acceptor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s16,22,carbonate,109,proton_acceptor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s17,82,unknown,113,proton_donor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s18,21,carbonate,96,proton_acceptor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s19,24,carbonate,114,proton_acceptor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s21,22,unknown,118,proton_donor,query_carrier
+lmod0006-S1,lmod0006,literature_modern,s24,22,carbonate,109,proton_acceptor,query_carrier
+lmod0007-S1,lmod0007,literature_modern,s01,40,tfa,82,proton_donor,concrete
+lmod0007-S1,lmod0007,literature_modern,s03,12,tfa,89,proton_acceptor,concrete
+lmod0007-S1,lmod0007,literature_modern,s04,12,tfa,89,proton_donor,concrete
+lmod0007-S1,lmod0007,literature_modern,s06,13,tfa,96,proton_acceptor,concrete
+lmod0007-S1,lmod0007,literature_modern,s10,38,tfa,103,proton_acceptor,concrete
+lmod0007-S1,lmod0007,literature_modern,s14,60,tfa,110,proton_donor,concrete
+lmod0007-S1,lmod0007,literature_modern,s16,62,tfa,117,proton_acceptor,concrete
+lmod0007-S1,lmod0007,literature_modern,s17,62,tfa,117,proton_donor,concrete
+lmod0007-S1,lmod0007,literature_modern,s19,63,tfa,124,proton_acceptor,concrete
+lmod0008-S2,lmod0008,literature_modern,s01,40,tfa,46,proton_donor,concrete
+lmod0008-S2,lmod0008,literature_modern,s03,41,tfa,53,proton_donor,concrete
+lmod0008-S2,lmod0008,literature_modern,s03,32,tfa,60,proton_acceptor,concrete
+lmod0008-S2,lmod0008,literature_modern,s07,45,tfa,67,proton_donor,concrete
+lmod0008-S2,lmod0008,literature_modern,s10,45,tfa,67,proton_acceptor,concrete
+lmod0010-S2,lmod0010,literature_modern,s02,38,unknown,40,proton_donor,query_carrier
+lmod0013-S1,lmod0013,literature_modern,s03,40,methanol,41,proton_acceptor,concrete
+lmod0013-S2,lmod0013,literature_modern,s04,41,unknown,42,proton_donor,query_carrier
+lmod0013-S3,lmod0013,literature_modern,s04,44,aq_HCl,50,proton_acceptor,concrete
+lmod0013-S3,lmod0013,literature_modern,s05,48,aq_HCl,51,proton_donor,concrete
+lmod0013-S3,lmod0013,literature_modern,s05,41,aq_HCl,53,proton_acceptor,concrete
+lmod0013-S3,lmod0013,literature_modern,s07,49,aq_HCl,54,proton_donor,concrete
+lmod0013-S3,lmod0013,literature_modern,s07,47,aq_HCl,56,proton_acceptor,concrete
+lmod0015-S1,lmod0015,literature_modern,s02,20,methanol,42,proton_donor,concrete
+lmod0015-S2,lmod0015,literature_modern,s08,53,unknown,154,proton_donor,query_carrier
+lmod0015-S2,lmod0015,literature_modern,s13,60,unknown,155,proton_donor,query_carrier
+lmod0015-S2,lmod0015,literature_modern,s15,61,unknown,156,proton_donor,query_carrier
+lmod0016-S3,lmod0016,literature_modern,s01,29,ammonium,31,proton_donor,concrete
+lmod0016-S3,lmod0016,literature_modern,s02,30,ammonium,32,proton_donor,concrete
+lmod0016-S3,lmod0016,literature_modern,s03,20,water,33,proton_acceptor,concrete
+lmod0016-S4,lmod0016,literature_modern,s02,28,unknown,35,proton_acceptor,query_carrier
+lmod0016-S4,lmod0016,literature_modern,s04,28,unknown,35,proton_donor,query_carrier
+lmod0017-S1,lmod0017,literature_modern,s10,30,unknown,56,proton_donor,query_carrier
+lmod0018-S2,lmod0018,literature_modern,s02,25,water,26,proton_donor,concrete
+lmod0020-S2,lmod0020,literature_modern,s03,15,unknown,91,proton_acceptor,query_carrier
+lmod0021-S2,lmod0021,literature_modern,s03,19,aq_HCl,31,proton_acceptor,concrete

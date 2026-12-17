@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="mechstage-db Architecture Overview">
+  <rect x="0" y="0" width="960" height="280" rx="16" fill="#0f2942"/>
+  <rect x="40" y="40" width="880" height="200" rx="12" fill="#163654" stroke="#2d5b88" stroke-width="1.5"/>
+  <text x="72" y="84" fill="#ffffff" font-family="system-ui,Segoe UI,Helvetica,sans-serif" font-size="24" font-weight="700">mechstage-db</text>
+  <text x="72" y="110" fill="#cbd5e1" font-family="system-ui,Segoe UI,Helvetica,sans-serif" font-size="14">Unified 100%-English Stage, Workup &amp; Biosynthesis Mechanism Knowledge Base</text>
+  <rect x="72" y="132" width="192" height="84" rx="8" fill="#0b2033" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="86" y="160" fill="#7dd3fc" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Stage &amp; Workup Graphs</text>
+  <text x="86" y="186" fill="#ffffff" font-family="system-ui,sans-serif" font-size="20" font-weight="700">753 stages</text>
+  <text x="86" y="205" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">3471 steps / 9468 arrows</text>
+  <rect x="282" y="132" width="192" height="84" rx="8" fill="#0b2033" stroke="#34d399" stroke-width="1.2"/>
+  <text x="296" y="160" fill="#6ee7b7" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Validated Compounds</text>
+  <text x="296" y="186" fill="#ffffff" font-family="system-ui,sans-serif" font-size="20" font-weight="700">2694</text>
+  <text x="296" y="205" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">RDKit stereo + 1538 textbook refs</text>
+  <rect x="492" y="132" width="192" height="84" rx="8" fill="#0b2033" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="506" y="160" fill="#fcd34d" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Open Enzymology</text>
+  <text x="506" y="186" fill="#ffffff" font-family="system-ui,sans-serif" font-size="20" font-weight="700">1003 + 827</text>
+  <text x="506" y="205" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">M-CSA (CC BY 4.0) &amp; MITE</text>
+  <rect x="702" y="132" width="186" height="84" rx="8" fill="#0b2033" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="716" y="160" fill="#d8b4fe" font-family="system-ui,sans-serif" font-size="12" font-weight="600">DOI Benchmarks</text>
+  <text x="716" y="186" fill="#ffffff" font-family="system-ui,sans-serif" font-size="20" font-weight="700">2215 + 661</text>
+  <text x="716" y="205" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">0 bare [H+] | 0 CJK | MIT</text>
+</svg>

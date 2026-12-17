@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "stage_mechanisms": 1378,
+  "stage_cohorts": {
+    "canonical_archetypes": 144,
+    "enzymology_open": 124,
+    "literature_biosyn_open": 123,
+    "literature_mechanisms": 395,
+    "literature_modern": 38,
+    "mcsa_catalytic_open": 529,
+    "orgsyn_open": 25
+  },
+  "mcsa_entries": 1003,
+  "mite_reactions": 827,
+  "validated_compounds": 2694,
+  "lit_chemdraw_specs": 2215,
+  "pymol_3d_crossval": 661
+}

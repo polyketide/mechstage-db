@@ -1,0 +1,1004 @@
+﻿mcsa_id,enzyme_name,all_ecs,reference_uniprot_id,step_count
+1,glutamate racemase,5.1.1.3,P56868,5
+2,beta-lactamase (Class A),3.5.2.6,P62593,12
+3,NAD(P)H dehydrogenase (quinone),1.6.5.2,P15559,5
+4,nitrite reductase (copper type),1.7.2.1,P25006,13
+5,carboxypeptidase D,3.4.16.6,P08819,6
+6,glutathione-disulfide reductase,1.8.1.7,P00390,7
+7,isocitrate dehydrogenase (NADP+),1.1.1.42,P08200,15
+8,nicotinate-nucleotide diphosphorylase (carboxylating) (type II),2.4.2.19,P9WJJ7,7
+9,methionine adenosyltransferase,2.5.1.6,P31153,3
+10,3-hydroxydecanoyl-[acyl-carrier-protein] dehydratase,4.2.1.59,P0A6Q3,4
+11,deoxyribonuclease IV (phage-T4-induced),3.1.21.2,P0A6C1,3
+12,ornithine carbamoyltransferase,2.1.3.3,P00480,8
+13,amine dehydrogenase,1.4.9.1,"P29894, P22619",25
+14,chloride peroxidase (vanadate dependent),1.11.1.10,P49053,7
+15,beta-lactamase (Class B1),3.5.2.6,P25910,3
+16,beta-lactamase (Class B1),3.5.2.6,P04190,4
+17,purine-nucleoside phosphorylase,2.4.2.1,P00491,12
+18,glycine amidinotransferase,2.1.4.1,P50440,4
+19,"mannosyl-oligosaccharide 1,2-alpha-mannosidase",3.2.1.113,Q9UKM7,9
+20,fumarate reductase (quinol),1.3.5.4,Q07WU7,5
+21,malate dehydrogenase (oxaloacetate-decarboxylating),1.1.1.38,P23368,5
+22,aralkylamine N-acetyltransferase,2.3.1.87,Q29495,5
+23,glycine N-methyltransferase,2.1.1.20,P13255,2
+24,4-chlorobenzoyl-CoA dehalogenase,3.8.1.7,A5JTM5,5
+25,N-carbamoylsarcosine amidase,3.5.1.59,P32400,6
+26,phosphatidylinositol diacylglycerol-lyase,4.6.1.13,P14262,3
+27,phospholipase C,3.1.4.3,P09598,6
+28,phosphoinositide phospholipase C,3.1.4.11,P10688,3
+29,glutamin-(asparagin-)ase,3.5.1.38,P10182,5
+30,formate C-acetyltransferase,2.3.1.54,P09373,8
+31,thymidylate synthase,2.1.1.45,P00469,18
+32,lactoylglutathione lyase,4.4.1.5,Q04760,5
+33,methylmalonyl-CoA epimerase,5.1.99.1,Q8VQN0,4
+34,"catechol 2,3-dioxygenase",1.13.11.2,P06622,8
+35,phosphorylase kinase,2.7.11.19,P00518,3
+36,(S)-2-haloacid dehalogenase,3.8.1.2,Q60099,4
+37,prostaglandin-endoperoxide synthase,1.14.99.1,Q05769,8
+38,GTP cyclohydrolase I,3.5.4.16,P0A6T5,11
+39,inosine-uridine preferring nucleoside hydrolase,3.2.2.1,Q27546,3
+40,phosphoglycerate kinase,2.7.2.3,P07378,2
+41,deoxyribonuclease I,3.1.21.1,P00639,3
+42,nuclease,3.1.30.2,P13717,4
+43,purple acid phosphatase,3.1.3.2,P80366,5
+44,alkaline phosphatase,3.1.3.1,P00634,5
+45,cyclomaltodextrin glucanotransferase,2.4.1.19,P43379,3
+46,site-specific DNA-methyltransferase (adenine-specific),2.1.1.72,P14385,3
+47,protein-tyrosine-phosphatase non-receptor class,3.1.3.48,P15273,3
+48,hypoxanthine phosphoribosyltransferase,2.4.2.8,P00492,3
+49,histidine decarboxylase,4.1.1.22,P00862,8
+50,orotidine-5'-phosphate decarboxylase,4.1.1.23,P25971,12
+51,phosphoenolpyruvate carboxykinase (ATP),4.1.1.49,P22259,3
+52,fructose-bisphosphate aldolase (Class II),4.1.2.13,P0AB71,5
+53,malate synthase,2.3.3.9,P37330,9
+54,3-dehydroquinate dehydratase (type I),4.2.1.10,P24670,10
+55,3-dehydroquinate dehydratase (type II),4.2.1.10,P15474,4
+56,tRNA-pseudouridine synthase,5.4.99.25,Q9WZW0,17
+57,nitrile hydratase,4.2.1.84,"P13448, P13449",9
+58,adenylate cyclase,4.6.1.1,"P26769, P30803",3
+59,3-dehydroquinate synthase,4.2.3.4,P07547,6
+60,glucosamine-6-phosphate deaminase,3.5.99.6,P0A759,20
+61,2-hydroxymuconate tautomerase,5.3.2.6,Q01468,3
+62,methylmalonyl-CoA mutase,5.4.99.2,"P11653, P11652",7
+63,methylaspartate mutase,5.4.99.1,"P80077, P80078",7
+64,DNA topoisomerase (type III),5.6.2.1,P14294,3
+65,adenylosuccinate synthase,6.3.4.4,P0A7D4,5
+66,D-alanine transaminase,2.6.1.21,P19938,13
+67,alanine dehydrogenase,1.4.1.1,O52942,5
+68,isovaleryl-CoA dehydrogenase,1.3.8.4,P26440,5
+69,acyl-[acyl-carrier-protein]-UDP-N-acetylglucosamine O-acyltransferase,2.3.1.129,P0A722,3
+70,methylmalonyl-CoA decarboxylase,7.2.4.3,P52045,3
+71,uridine nucleosidase (family I),3.2.2.3,P12295,14
+72,L-fuculose-phosphate aldolase,4.1.2.17,P0AB87,3
+73,4a-hydroxytetrahydrobiopterin dehydratase,4.2.1.96,P61459,5
+74,dethiobiotin synthase,6.3.3.3,P13000,5
+75,aspartate-ammonia ligase,6.3.1.1,P00963,4
+76,NAD+ ADP-ribosyltransferase,2.4.2.30,P26446,4
+77,acetyl-CoA C-acyltransferase,2.3.1.16,P27796,7
+78,citrate (Si)-synthase,2.3.3.1,P23007,4
+79,nicotinate-nucleotide-dimethylbenzimidazole phosphoribosyltransferase,2.4.2.21,Q05603,5
+80,adenylosuccinate lyase,4.3.2.2,Q9X0I0,4
+81,chorismate mutase (AroQ),5.4.99.5,P32178,2
+82,glutamine-fructose-6-phosphate transaminase (isomerizing),2.6.1.16,P17169,15
+83,phospholipase A2 (group IB),3.1.1.4,P00592,3
+84,6-pyruvoyltetrahydropterin synthase,4.2.3.12,P27213,7
+85,methylglyoxal synthase,4.2.3.3,P0A731,5
+86,arginine kinase,2.7.3.3,P51541,3
+87,urease,3.5.1.5,"P18316, P18315, P18314",18
+88,UDP-glucose-hexose-1-phosphate uridylyltransferase,2.7.7.12,P09148,3
+89,pentalenene synthase,4.2.3.7,Q55012,14
+90,adenosylhomocysteinase,3.3.1.1,P10760,7
+91,pyrimidine-nucleoside phosphorylase,2.4.2.2,P77836,5
+92,UDP-glucose 6-dehydrogenase,1.1.1.22,P0C0F4,14
+93,hydroxymethylglutaryl-CoA reductase (NADPH),1.1.1.34,P04035,15
+94,1-alkyl-2-acetylglycerophosphocholine esterase,3.1.1.47,Q29460,6
+95,L-fucose isomerase,5.3.1.25,P69922,6
+96,creatinase,3.5.3.3,P38488,5
+97,cytidine deaminase,3.5.4.5,P0ABF6,6
+98,peptide deformylase,3.5.1.88,P0A6K3,4
+99,methanol dehydrogenase (cytochrome c),1.1.2.7,"P38539, P38540",14
+100,betaine-aldehyde dehydrogenase,1.2.1.8,P56533,6
+101,bis(5'-adenosyl)-triphosphatase,3.6.1.29,P49789,3
+102,L-lactate dehydrogenase (cytochrome),1.1.2.3,P00175,15
+103,vanillyl-alcohol oxidase,1.1.3.38,P56216,9
+104,quinoprotein glucose dehydrogenase,1.1.5.2,P13650,17
+105,aldehyde dehydrogenase (FAD-independent),1.2.99.7,Q46509,5
+106,pyruvate dehydrogenase (acetyl-transferring),1.2.4.1,"P21874, P21873",9
+107,aerobic carbon monoxide dehydrogenase,1.2.5.3,"P19921, P19919, P19920",16
+108,"2,4-dienoyl-CoA reductase (NADPH)",1.3.1.34,P42593,7
+109,dihydroorotate oxidase (class II),1.3.5.2,Q02127,11
+110,D-amino-acid oxidase,1.4.3.3,P80324,15
+111,glutamate synthase (ferredoxin),1.4.7.1,P55038,11
+112,dihydrofolate reductase (bacterial),1.5.1.3,P00381,2
+113,sarcosine oxidase,1.5.3.1,P40859,23
+114,trimethylamine dehydrogenase,1.5.8.2,P16099,7
+115,cytokinin dehydrogenase,1.5.99.12,Q9T0N8,6
+116,NAD(P)+ transhydrogenase (AB-specific),1.6.1.2,"Q2RSB2, Q2RSB4",4
+117,NADPH-hemoprotein reductase,1.6.2.4,P00388,6
+118,urate oxidase,1.7.3.3,Q00511,6
+119,pyruvate:ferredoxin oxidoreducatse,1.2.7.1,P94692,8
+120,methylenetetrahydrofolate reductase [NAD(P)H],1.5.1.20,P0AEZ1,4
+121,sulfite oxidase,1.8.3.1,P07850,5
+122,protein-methionine-S-oxide reductase (MsrA),1.8.4.11,P54149,19
+123,adenylyl-sulfate reductase,1.8.99.2,"O28603, O28604",6
+124,cytochrome-c oxidase (AA3 type),1.9.3.1,"P00396, P68530, Q6JTG5",13
+125,catechol oxidase,1.10.3.1,Q9ZP19,6
+126,cytochrome-c3 hydrogenase,1.12.2.1,P12944,6
+127,ferredoxin hydrogenase,1.12.7.2,"P07598, P07603",7
+128,Photinus-luciferin 4-monooxygenase (ATP-hydrolysing),1.13.12.7,P08659,6
+129,taurine dioxygenase,1.14.11.17,P37610,7
+130,"naphthalene 1,2-dioxygenase",1.14.12.12,"P0A110, P0A112",10
+131,4-hydroxybenzoate 3-monooxygenase,1.14.13.2,P20586,10
+132,alkanal monooxygenase (FMN-linked),1.14.14.3,"P07740, P07739",20
+133,camphor 5-monooxygenase,1.14.15.1,P00183,7
+134,tyrosine 3-monooxygenase,1.14.16.2,P04177,7
+135,peptidylglycine monooxygenase,1.14.17.3,P14925,39
+136,acyl-[acyl-carrier-protein] desaturase,1.14.19.2,P22337,6
+137,deacetoxycephalosporin-C synthase,1.14.20.1,P18548,8
+138,superoxide dismutase,1.15.1.1,P00445,3
+139,xanthine dehydrogenase (mammalian),1.17.1.4,P80457,15
+140,ribonucleoside-triphosphate reductase (class II),1.17.4.2,Q59490,14
+141,4-cresol dehydrogenase (hydroxylating),1.17.9.1,"P09788, P09787",12
+142,ferredoxin-NADP+ reductase (adrenodoxin-type),1.18.1.2,P08165,4
+143,arsenate reductase,1.20.4.1,P0A006,6
+144,arsenite oxidase,1.20.9.1,"Q7SIF4, Q7SIF3",6
+145,isopenicillin-N synthase,1.21.3.1,P05326,15
+146,pyrogallol hydroxytransferase,1.97.1.2,P80563,27
+147,serine hydroxymethyltransferase,2.1.2.1,P07511,8
+148,transaldolase (type I),2.2.1.2,P0A870,20
+149,protein-glutamine gamma-glutamyltransferase (eukaryotic),2.3.2.13,P00488,5
+150,nucleoside-diphosphate kinase,2.7.4.6,P22887,3
+151,2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase,2.7.6.3,P26281,2
+152,holo-[acyl-carrier-protein] synthase,2.7.8.7,"P96618, P80643",4
+153,thiosulfate sulfurtransferase (eukaryotic),2.8.1.1,P00586,3
+154,estrone sulfotransferase,2.8.2.4,P49888,2
+155,formyl-CoA transferase,2.8.3.16,O06644,16
+156,coenzyme-B sulfoethylthiotransferase,2.8.4.1,"P11558, P11560, P11562",11
+157,hydroxyacylglutathione hydrolase,3.1.2.6,Q16775,5
+158,cerebroside-sulfatase,3.1.6.8,P15289,4
+159,aryldialkylphosphatase,3.1.8.1,P0A434,7
+160,exodeoxyribonuclease III,3.1.11.2,P09030,3
+161,crossover junction endodeoxyribonuclease,3.1.22.4,P13340,3
+162,deoxyribonuclease (pyrimidine dimer),3.1.25.1,P04418,9
+163,ribonuclease HI,3.1.26.4,P0A7Y4,7
+164,ribonuclease 1,4.6.1.18,P61823,3
+165,micrococcal nuclease,3.1.31.1,P00644,3
+166,leukotriene-A4 hydrolase,3.3.2.6,P09960,8
+167,bacterial leucyl aminopeptidase,3.4.11.10,Q01693,4
+168,membrane dipeptidase,3.4.13.19,P16444,4
+169,dipeptidyl-peptidase IV,3.4.14.5,P27487,6
+170,peptidyl-dipeptidase A,3.4.15.1,P12821,4
+171,carboxypeptidase A,3.4.17.1,P00730,9
+172,isoaspartyl dipeptidase,3.4.19.5,P39377,3
+173,trypsin,3.4.21.4,P35049,5
+174,papain,3.4.22.2,P00784,5
+175,HIV-1 retropepsin,3.4.23.16,P04585,3
+176,thermolysin,3.4.24.27,P00800,4
+177,proteasome endopeptidase complex,3.4.25.1,P25043,5
+178,"H+-transporting two-sector ATPase (F-type, mitochondrial)",7.1.2.2,"P19483, P00829, P05631, P01096",3
+179,chaperonin ATPase,5.6.1.7,P61112,3
+180,fumarylacetoacetase,3.7.1.2,P35505,5
+181,phosphonoacetaldehyde hydrolase,3.11.1.1,O31156,9
+182,methylisocitrate lyase,4.1.3.30,P77541,16
+183,deoxyribodipyrimidine photo-lyase,4.1.99.3,P00914,7
+184,pectate lyase L (polysaccharide lyase 9 family),4.2.2.2,P0C1A7,10
+185,8-oxoguanine DNA-glycosylase (type-1 OGG1 family),4.2.99.18,O15527,9
+186,L-serine ammonia-lyase,4.3.1.17,P09367,8
+187,mandelate racemase,5.1.2.2,P11444,4
+188,UDP-glucose 4-epimerase,5.1.3.2,P09147,6
+189,peptidylprolyl isomerase (cyclophilin-type),5.2.1.8,P62937,0
+190,isopentenyl-diphosphate delta-isomerase (type 1),5.3.3.2,Q46822,5
+191,protein disulfide-isomerase (eukaryotic),5.3.4.1,P07237,4
+192,prostaglandin-E synthase,5.3.99.3,Q9N0A4,8
+193,precorrin-8X methylmutase,5.4.99.61,P21638,4
+194,phosphomannomutase/ phosphoglucomutase,5.4.2.8,P26276,3
+195,"glutamate-1-semialdehyde 2,1-aminomutase",5.4.3.8,P24630,13
+196,chalcone isomerase,5.5.1.6,P28012,2
+197,tyrosine-tRNA ligase,6.1.1.1,P00952,3
+198,long-chain-fatty-acid-CoA ligase,6.2.1.3,Q5SKN9,4
+199,glutathione synthase (prokaryotic),6.3.2.3,P04425,4
+200,NAD+ synthase,6.3.1.5,P08164,5
+201,propionyl-CoA carboxylase,6.4.1.3,Q9X4K7,8
+202,DNA ligase (ATP),6.5.1.1,P00969,4
+203,lysozyme (glycosyl hydrolase 22 family),3.2.1.17,P00698,6
+204,uroporphyrinogen-III synthase,4.2.1.75,P10746,5
+205,Glycogen phosphorylase,2.4.1.1,P00489,3
+206,beta-phosphoglucomutase,5.4.2.6,P71447,5
+207,"pyruvate, phosphate dikinase",2.7.9.1,P22983,4
+208,ubiquinol-cytochrome-c reductase,7.1.1.8,"P08067, P07143, P00163",8
+209,adenosine kinase,2.7.1.20,Q9TVW2,3
+210,beta-lactamase (Class D),3.5.2.6,P13661,5
+211,oxygen insensitive NAD(P)H nitroreductase,1.7.1.16,P38489,6
+212,nitrogenase,1.18.6.1,"P07328, P07329, P00459",16
+213,alanine racemase,5.1.1.1,P10724,7
+214,amidophosphoribosyltransferase,2.4.2.14,P0AG16,6
+215,pyruvate decarboxylase,4.1.1.1,P06169,7
+216,carbonate dehydratase (alpha class),4.2.1.1,P00918,4
+217,(S)-hydroxynitrile lyase,4.1.2.47,P52704,3
+218,triacylglycerol lipase (pancreatic),3.1.1.3,P29183,5
+219,transketolase,2.2.1.1,P29401,14
+220,benzoylformate decarboxylase,4.1.1.7,P20906,27
+221,benzoin aldolase,4.1.2.38,Q9F4L3,7
+222,fructose-bisphosphate aldolase (Class I),4.1.2.13,P00883,11
+223,pyruvate carboxylase,6.4.1.1,Q2K340,17
+224,histone acetyltransferase (HAT1 family),2.3.1.48,Q12341,5
+225,adenosylmethionine decarboxylase (prokaryotic),4.1.1.50,Q9WZC3,15
+226,UDP-sulfoquinovose synthase,3.13.1.1,O48917,5
+227,GDP-L-fucose synthase,1.1.1.271,P32055,13
+228,"dTDP-glucose 4,6-dehydratase",4.2.1.46,P27830,11
+229,pantoate-beta-alanine ligase,6.3.2.1,P9WIL5,6
+230,porphobilinogen synthase,4.2.1.24,Q59643,17
+231,oxalate decarboxylase,4.1.1.2,O34714,8
+232,DNA topoisomerase (type IB),5.6.2.1,P68698,3
+233,DNA endonuclease I-CreI,3.1.21.-,P05725,3
+234,GMP synthase (glutamine-hydrolysing),6.3.5.2,P04079,7
+235,arginine-tRNA ligase,6.1.1.19,Q05506,4
+236,3-dehydro-L-gulonate-6-phosphate decarboxylase,4.1.1.85,P39304,8
+237,pteridine reductase,1.5.1.33,O76290,4
+238,assemblin,3.4.21.97,P16753,5
+239,peroxidase,1.11.1.7,P00433,20
+240,histone/protein deacetylase,3.5.1.98,P53686,8
+241,penicillin amidase (peptidase C59 family),3.5.1.11,P12256,5
+242,sphingomyelin phosphodiesterase D (Class I),3.1.4.41,Q8I914,5
+243,pyridoxine 5'-phosphate synthase,2.6.99.2,P0A794,9
+244,S-methyl-5'-thioadenosine phosphorylase,2.4.2.28,Q13126,4
+245,"tyrosine 2,3-aminomutase",5.4.3.6,Q8GMG0,9
+246,receptor protein-tyrosine kinase,2.7.10.1,P06213,6
+247,riboflavin synthase,2.5.1.9,Q9Y7P0,10
+248,chloride peroxidase (cofactor free),1.11.1.10,O31168,7
+249,adenosylmethionine--8-amino-7-oxononanoate transaminase,2.6.1.62,P12995,13
+250,chloride peroxidase (heme dependent),1.11.1.10,P04963,7
+251,methylated-DNA--[protein]-cysteine S-methyltransferase,2.1.1.63,P16455,2
+252,indole-3-glycerol-phosphate synthase,4.1.1.48,Q06121,5
+253,geranyltranstransferase,2.5.1.10,P08836,4
+254,squalene-hopene cyclase,5.4.99.17,P33247,14
+255,alcohol dehydrogenase (SDR type),1.1.1.1,P00334,3
+256,alcohol dehydrogenase (class I),1.1.1.1,P00327,2
+257,beta-lactamase (Class C),3.5.2.6,P05364,5
+258,beta-lactamase (Class B1),3.5.2.6,P52700,6
+259,bornyl diphosphate synthase,5.5.1.8,O81192,7
+260,hydroxymethylbilane synthase,2.5.1.61,P06983,14
+261,aristolochene synthase,4.2.3.9,Q03471,13
+262,trichodiene synthase,4.2.3.6,P13513,7
+263,epi-isozizaene synthase,4.2.3.37,Q9K499,9
+264,squalene synthase,2.5.1.21,P37268,8
+265,5-epi-aristolochene synthase,4.2.3.61,Q40577,10
+266,N4-(beta-N-acetylglucosaminyl)-L-asparaginase,3.5.1.26,P20933,5
+267,dihydrodipicolinate synthase,4.3.3.7,P0A6L2,10
+268,methionine synthase,2.1.1.13,P13009,4
+269,muconate cycloisomerase (syn),5.5.1.1,Q4K9X1,3
+270,ribulose-phosphate 3-epimerase (cytoplasmic),5.1.3.1,Q9SE42,8
+271,phosphoenolpyruvate mutase,5.4.2.9,P56839,6
+272,isocitrate lyase,4.1.3.1,P9WKK7,4
+273,L-ribulose-5-phosphate 4-epimerase,5.1.3.4,P08203,4
+274,pyruvate oxidase,1.2.3.3,P37063,13
+275,pyruvate dehydrogenase (cytochrome),1.2.5.1,P07003,13
+276,nitrate reductase,1.7.99.4,Q53176,8
+277,mercury(II) reductase,1.16.1.1,P00392,32
+278,plastoquinol-plastocyanin reductase,7.1.1.6,P50057,3
+279,phosphoadenylyl-sulfate reductase (thioredoxin),1.8.4.8,P17854,6
+280,3-methyl-2-oxobutanoate dehydrogenase (2-methylpropanoyl-transferring),1.2.4.4,"P12694, P21953",8
+281,electron-transferring-flavoprotein dehydrogenase,1.5.5.1,P55931,8
+282,mitogen-activated protein kinase kinase,2.7.12.2,P36507,4
+283,aminodeoxychorismate synthase,2.6.1.85,"P05041, P00903",8
+284,thiocyanate hydrolase,3.5.5.8,"O66188, O66187, O66186",8
+285,"oligo-1,6-glucosidase",3.2.1.10,P21332,3
+286,O-phospho-L-seryl-tRNASec:L-selenocysteinyl-tRNA synthase,2.9.1.2,Q6LZM9,11
+287,sulfate adenylyltransferase,2.7.7.4,P08536,3
+288,glutaryl-7-aminocephalosporanic-acid acylase,3.5.1.93,P07662,7
+289,acetolactate synthase (biosynthetic),2.2.1.6,P07342,11
+290,adenylate kinase,2.7.4.3,P27142,2
+291,malonyl-CoA-acyl carrier protein transacylase,2.3.1.39,P0AAI9,6
+292,beta-ketoacyl-[acyl carrier protein] synthase I,2.3.1.41,P0A953,8
+293,DNA (cytosine-5-)-methyltransferase (HhaI),2.1.1.37,P05102,5
+294,succinate dehydrogenase (ubiquinone),1.3.5.1,Q9YHT1,4
+295,methylphosphotriester-DNA--protein-cysteine S-methyltransferase,2.1.1.-,P06134,2
+296,glycerol-3-phosphate cytidylyltransferase,2.7.7.39,P27623,2
+297,alkylmercury lyase,4.99.1.2,P77072,7
+298,tartronate-semialdehyde synthase,4.1.1.47,P0AEP7,7
+299,pantetheine-phosphate adenylyltransferase,2.7.7.3,P0A6I6,2
+300,glycerophosphodiester phosphodiesterase,3.1.4.46,Q8RB32,3
+301,glutaminase,3.5.1.2,O31465,5
+302,asparagine synthase (glutamine-hydrolysing),6.3.5.4,P22106,9
+303,(carboxyethyl)arginine beta-lactam-synthase,6.3.3.4,P0DJQ7,4
+304,glutamate synthase (NADPH),1.4.1.13,Q05755,11
+305,aminodeoxychorismate lyase (class IV),4.1.3.38,P28305,13
+306,phycoerythrobilin synthase,1.3.7.6,Q58MU6,12
+307,E1 ubiquitin-activating enzyme,6.2.1.45,"P22515, P06104",5
+308,xylose isomerase (actinobacterial),5.3.1.5,P12070,12
+309,isoleucine-tRNA ligase (type 2),6.1.1.5,P56690,4
+310,D-alanine-(R)-lactate ligase,6.1.2.1,P25051,4
+311,phosphopyruvate hydratase,4.2.1.11,P00924,3
+312,glycerol dehydrogenase,1.1.1.6,Q9WYQ4,2
+313,DNA-3-methyladenine glycosylase II,3.2.2.21,P04395,3
+314,anthranilate synthase,4.1.3.27,"Q06128, Q06129",7
+315,enoyl-CoA hydratase,4.2.1.17,P14604,3
+316,argininosuccinate synthetase,6.3.4.5,P59846,5
+317,UDP-N-acetylmuramoyl-L-alanine---D-glutamate ligase,6.3.2.9,P14900,6
+318,glutamate-tRNA ligase,6.1.1.17,P27000,4
+319,NADPH dehydrogenase,1.6.99.1,Q02899,4
+320,sulfide:quinone oxidoreductase,1.8.5.4,Q7ZAG8,5
+321,ribonuclease D,3.1.13.5,P09155,3
+322,galactose oxidiase,1.1.3.9,P0CS93,7
+323,nitrate reductase,1.7.7.1,P05314,14
+324,triosephosphate isomerase,5.3.1.1,P00940,9
+325,isochorismate synthase (menaquinone-specific),5.4.4.2,P38051,3
+326,pyruvate kinase,2.7.1.40,P11974,3
+327,protein histidine kinase (CheA),2.7.-.-,Q56310,3
+328,phosphoribosylanthranilate isomerase,5.3.1.24,Q56320,5
+329,"dTDP-6-deoxy-D-xylo-4-hexulose 3,5 epimerase",5.1.3.13,Q9HU21,7
+330,serine racemase,5.1.1.18,O59791,7
+331,inositol-3-phosphate synthase,5.5.1.4,P11986,6
+332,tRNA-(m1-G37)-methyl transferase,2.1.1.228,P43912,3
+333,1-deoxy-D-xylulose 5-phosphate synthase,2.2.1.7,Q9RUB5,8
+334,diaminopimelate epimerase,5.1.1.7,P44859,2
+335,aspartate racemase (CC-type),5.1.1.13,O58403,3
+336,L-3-hydroxyacyl-CoA dehydrogenase,1.1.1.35,Q16836,4
+337,protein-glutamate methylesterase (CheB),3.1.1.61,P04042,5
+338,RNAse II,3.1.13.1,P30850,3
+339,DNA beta-glucosyltransferase,2.4.1.27,P04547,3
+340,"beta-galactoside alpha-2,3-sialyltransferase",2.4.99.4,Q02745,3
+341,"3,2-trans-enoyl-CoA isomerase (mitochondrial)",5.3.3.8,P42126,3
+342,"delta(3,5)-delta(2,4)-dienoyl-CoA isomerase",5.3.3.-,Q62651,2
+343,methylglutaconyl-CoA hydratase,4.2.1.18,Q13825,3
+344,histone acetyltransferase (crotonase type),2.3.1.48,Q9Y232,3
+345,3-hydroxyisobutyryl-CoA hydrolase,3.1.2.4,Q6NVY1,6
+346,"1,4-dihydroxy-2-naphthoyl-CoA synthase",4.1.3.36,P9WNP5,6
+347,feruloyl CoA hydratase/lyase,4.-.-.-,O69762,5
+348,chloromuconate cycloisomerase,5.5.1.7,P05404,3
+349,delta 5-3-ketosteroid isomerase,5.3.3.1,P07445,3
+350,histone-lysine N-methyltransferase (SET7/9 subfamily),2.1.1.43,Q8WTS6,3
+351,aldose 1-epimerase,5.1.3.3,Q96C23,3
+352,phosphoglucomutase,5.4.2.2,P00949,4
+353,UDP-N-acetylenolpyruvylglucosamine reductase (MurB),1.3.1.98,P08373,5
+354,cholesterol oxidase (GMC type),1.1.3.6,P22637,6
+355,naringenin-chalcone synthase,2.3.1.74,P30074,21
+356,"alpha-1,3-galactosetransferase",2.4.1.87,P14769,6
+357,thiaminase (class 1),2.5.1.2,P45741,5
+358,"lysine 2,3-aminomutase",5.4.3.2,Q9XBQ8,11
+359,lactoglutathione lyase,4.4.1.5,P0AC81,11
+360,strictosidine synthase,4.3.3.2,P68175,7
+361,aldoxime dehydratase,4.99.1.5,Q76K71,4
+362,prolyl cis-trans isomerase (FKBP-type),5.2.1.8,P62942,0
+363,glycinamide ribonucleotide transformylase,2.1.2.2,P08179,3
+364,thiamine phosphate synthase,2.5.1.3,P39594,3
+365,Phosphofructokinase I,2.7.1.11,P0A796,3
+366,DNA topoisomerase I (type 1A),5.6.2.1,P06612,4
+367,N(2)-(2-carboxyethyl)arginine synthase,2.5.1.66,Q9LCV9,9
+368,UDP-galactopyranose mutase,5.4.99.9,P37747,24
+369,UDP-N-acetylglucosamine enolpyruvyl transferase,2.5.1.7,P33038,7
+370,lysine-specific [histone H3] demethylase,1.14.11.27,O75164,7
+371,3-isopropylmalate dehydrogenase,1.1.1.85,Q56268,0
+372,"NikJ, nikkomycin biosynthesis protein P1",5.-.-.-,Q712I6,0
+373,Vanadium-dependent bromoperoxidase (organic sulfide oxidation),1.11.1.18,P81701,8
+374,Vanadium-dependent bromoperoxidase (organic molecule bromination),1.11.1.18,P81701,8
+375,Purine nucleoside phosphorylase DeoD-type,2.4.2.1,P0ABP8,0
+376,adenosine deaminase,3.5.4.4,P03958,0
+377,N-succinylamino acid racemase,5.1.1.10,Q9RYA6,3
+378,"2-oxopropyl-CoM reductase, carboxylating",1.8.1.5,Q56839,0
+379,Xaa-Pro aminopeptidase,3.4.11.9,P15034,0
+380,sedolisin,3.4.21.100,P42790,0
+381,Thioredoxin reductase,1.8.1.9,P0A9P4,0
+382,P-(S)-hydroxymandelonitrile lyase,4.1.2.11,P52708,0
+383,tryptophan synthase,4.2.1.20,"P00929, P0A2K1",12
+384,Methionine--tRNA ligase,6.1.1.10,P23395,0
+385,formyltetrahydrofolate synthetase,6.3.4.3,P21164,3
+386,Vanadium-dependent bromoperoxidase (HOBr Formation),1.11.1.18,P81701,7
+387,chymotrypsinogen A,3.4.21.1,P00766,0
+388,aspartate racemase (CT type),5.1.1.13,A0A0H3JGH6,4
+389,methylenetetrahydrofolate dehydrogenase (NADP+),1.5.1.5,P11586,0
+390,laccase,1.10.3.2,Q5EBY5,0
+391,xanthine phosphoribosyltransferase,2.4.2.22,P0A9M5,0
+392,protein-glutamate O-methyltransferase,2.1.1.80,P07801,0
+393,"glucan 1,4-alpha-glucosidase",3.2.1.3,P69327,0
+394,dihydropteroate synthase,2.5.1.15,P0AC13,0
+395,nuclease P1,3.1.30.1,P24289,0
+396,aspartic peptidase,3.4.23.-,P56272,4
+397,alpha-amylase,3.2.1.1,P04063,3
+398,sulfite reductase (NADPH),1.8.1.2,P17846,0
+399,L-ascorbate peroxidase,1.11.1.11,P48534,0
+400,licheninase (glycosyl hydrolase 17 family),3.2.1.73,P12257,0
+401,bile salt-activated lipase,3.1.1.13,P30122,0
+402,dihydrodipicolinate reductase,1.17.1.8,P04036,0
+403,astacin,3.4.24.21,P07584,0
+404,aspartate---tRNA ligase,6.1.1.12,P04802,0
+405,aspartate carbamoyltransferase,2.1.3.2,"P0A786, P0A7F3",0
+406,protein phosphatase 2B,3.1.3.16,"Q08209, P63098",0
+407,carboxylesterase,3.1.1.1,Q0ZPV7,5
+408,argininosuccinate lyase,4.3.2.1,P24058,0
+409,aspartate 1-decarboxylase,4.1.1.11,P0A790,7
+410,tryptophanase,4.1.99.1,P28796,0
+411,aromatic-amino-acid transaminase,2.6.1.57,P95468,0
+412,prolyl aminopeptidase,3.4.11.5,P52279,0
+413,thymidine phosphorylase,2.4.2.4,P07650,0
+414,ribonuclease T1,3.1.27.3,P00651,0
+415,haloalkane dehalogenase (subfamily 1),3.8.1.5,P22643,0
+416,ribonucleoside-triphosphate reductase (class III),1.17.4.2,P07071,0
+417,histidine ammonia-lyase,4.3.1.3,P21310,0
+418,1-aminocyclopropane-1-carboxylate synthase,4.4.1.14,P37821,0
+419,3-amino-5-hydroxybenzoate synthase,4.2.1.144,O52552,0
+420,uracil phosphoribosyltransferase,2.4.2.9,Q26998,0
+421,isoamylase,3.2.1.68,P10342,0
+422,beta-galactosidase,3.2.1.23,P00722,0
+423,beta-glucuronidase,3.2.1.31,P08236,0
+424,phosphoserine transaminase,2.6.1.52,P23721,0
+425,plasmin,3.4.21.7,P00747,0
+426,ribonuclease T2,4.6.1.19,P08056,0
+427,site-specific DNA-methyltransferase (cytosine-N4-specific),2.1.1.113,P11409,0
+428,"mannan endo-1,4-beta-mannosidase",3.2.1.78,Q9ZF13,0
+429,aspartate-semialdehyde dehydrogenase,1.2.1.11,P0A9Q9,0
+430,8-amino-7-oxononanoate synthase,2.3.1.47,P12998,0
+431,acetylxylan esterase,3.1.1.72,O59893,0
+432,"endo-1,4-beta-xylanase (glycosyl hydrolase 11 family)",3.2.1.8,P09850,0
+433,neopullulanase,3.2.1.135,Q08751,0
+434,scyllo-inosamine-4-phosphate amidinotransferase,2.1.4.2,P08078,0
+435,carbamoyl-phosphate synthase (glutamine-hydrolysing),6.3.5.5,"P00968, P0A6F1",0
+436,beta-amylase,3.2.1.2,P10538,0
+437,"2,6-dioxo-6-phenylhexa-3-enoate hydrolase",3.7.1.8,Q75WN8,0
+438,HECT-type E3 ubiquitin transferase,2.3.2.26,"Q05086, P68036",0
+439,hyaluronate lyase,4.2.2.1,Q54873,0
+440,"cellulose 1,4-beta-cellobiosidase (non-reducing end)",3.2.1.91,P07987,0
+441,chondroitin AC lyase,4.2.2.5,Q59288,0
+442,beta-glucosidase (GH1),3.2.1.21,P26205,0
+443,[NiFeSe] hydrogenase,1.12.99.6,"P13065, P13063",0
+444,"cellulose 1,4-beta-cellobiosidase (non-reducing end)",3.2.1.91,P62694,0
+445,arginase,3.5.3.1,P53608,0
+446,"type II site-specific deoxyribonuclease, Cfr10I/Bse634I",3.1.21.4,P56200,0
+447,glutamate carboxypeptidase,3.4.17.11,P06621,0
+448,chitosanase,3.2.1.132,P33665,0
+449,cystathionine beta-lyase,4.4.1.8,P06721,0
+450,DNA ligase (NAD+),6.5.1.2,Q9ZHI0,0
+451,glucarate dehydratase,4.2.1.40,P0AES2,3
+453,Brefeldin A esterase,3.1.1.-,O68884,0
+454,high molecular weight acid phosphatase,3.1.3.2,P20646,0
+455,asparaginase,3.5.1.1,P00805,9
+456,dual-specificity phosphatase,3.1.3.16,P60484,0
+457,3-phosphoshikimate 1-carboxyvinyltransferase,2.5.1.19,P0A6D3,0
+458,methenyltetrahydrofolate cyclohydrolase,3.5.4.9,P11586,0
+459,guanyl-specific ribonuclease Sa,3.1.27.3,Q53752,0
+460,thioglucosidase,3.2.1.147,P29736,0
+461,enoyl-CoA hydratase,4.2.1.119,P51659,0
+462,low molecular weight phosphotyrosine protein phosphatase,3.1.3.48,P11064,0
+463,D(-)-tartrate dehydratase,4.2.1.81,Q89FH0,5
+464,alcohol dehydrogenase (class III),1.1.1.1,P11766,0
+465,cocaine esterase,3.1.1.84,Q9L9D7,0
+466,fusarinine-C ornithinesterase,3.1.1.48,Q9KX40,0
+467,haloalkane dehalogenase (subfamily 2),3.8.1.5,D4Z2G1,0
+468,methylaspartate ammonia-lyase,4.3.1.2,Q05514,4
+469,protein-tyrosine-phosphatase non-receptor type 1,3.1.3.48,P18031,0
+470,(3R)-hydroxyacyl-CoA dehydrogenase,1.1.1.-,P97852,0
+471,"inosine, adenosine, and guanine nucleoside hydrolase",3.2.2.1,Q9GPQ4,0
+472,serine/threonine-protein phosphatase 5,3.1.3.16,P53041,2
+473,NADP nitrous oxide-forming nitric oxide reductase,1.7.1.14,P23295,0
+474,chorismate mutase (AroH),5.4.99.5,P19080,2
+475,"chitinase (GH19, Class II)",3.2.1.14,P23951,0
+476,succinate---CoA ligase (ADP-forming),6.2.1.5,"P0AGE9, P0A836",0
+477,picornain 3C,3.4.22.28,P04936,0
+478,"chitinase (GH18, Class II)",3.2.1.14,P07254,0
+479,4-alpha-glucanotransferase,2.4.1.25,O87172,0
+480,polygalacturonase,3.2.1.15,P26214,0
+481,tryptophan---tRNA ligase,6.1.1.2,P00953,0
+482,"2,2-dialkylglycine decarboxylase (pyruvate)",4.1.1.64,P16932,0
+483,galactarolactone cycloisomerase,5.5.1.27,A9CEQ8,0
+484,protein farnesyltransferase,2.5.1.58,"Q04631, Q02293, P01116",0
+485,prephenate dehydratase,4.2.1.51,Q8KBW6,3
+486,polynucleotide 5'-phosphatase,3.1.3.33,O13297,0
+487,"GDP-mannose 4,6-dehydratase",4.2.1.47,P0AC88,0
+488,L-rhamnose isomerase,5.3.1.14,P32170,10
+490,dihydrofolate reductase (mammalian),1.5.1.3,P00374,0
+491,"6,7-dihydropteridine reductase",1.5.1.34,P11348,0
+492,carboxymethylenebutenolidase,3.1.1.45,P0A115,0
+493,tRNA pseudouridine38-40 synthase,5.4.99.12,P07649,15
+494,propanediol dehydratase,4.2.1.28,"Q59470, Q59471, Q59472",0
+495,"type II site-specific deoxyribonuclease,  BgII",3.1.21.4,O68557,0
+496,NAD(P)+ transhydrogenase (Re/Si-specific),1.6.1.2,Q13423,0
+497,nitric-oxide reductase (FMN),1.7.-.-,Q9FDN7,0
+498,glutathione synthase (eukaryotic),6.3.2.3,P48637,0
+499,"3,2-trans-enoyl-CoA isomerase (peroxisomal)",5.3.3.8,Q05871,3
+500,alcohol dehydrogenase (class II),1.1.1.1,Q9QYY9,0
+501,alcohol dehydrogenase (class V),1.1.1.1,P28332,0
+502,galactarate dehydratase (D-threo-forming),4.2.1.158,Q8EMJ9,4
+503,galactarate dehydratase (type III),4.2.1.158,B9JNP7,0
+504,"phosphoglycerate mutase (2,3-diphosphoglycerate-dependent)",5.4.2.11,P00950,0
+505,thiosulfate sulfurtransferase (prokaryotic),2.8.1.1,P52197,0
+506,ferredoxin--NADP reductase,1.18.1.2,P00455,0
+507,"H+-transporting two-sector ATPase (F-type, bacterial)",7.1.2.2,"P68699, P0AB98",4
+508,H+-transporting two-sector ATPase (V-type),7.1.2.2,P17255,0
+509,pectate lyase,4.2.2.2,Q9X592,0
+510,8-oxoguanine DNA-glycosylase (ExoA family),4.2.99.18,P27695,3
+511,peptidylprolyl isomerase (PpiC-type),5.2.1.8,Q13526,0
+512,protein disulfide-isomerase (DsbC),5.3.4.1,P0AEG6,7
+513,protein-Npi-phosphohistidine---sugar phosphotransferase (type II),2.7.1.191,Q59250,0
+514,protein-Npi-phosphohistidine---sugar phosphotransferase (type III),2.7.1.191,P23532,0
+515,N-hydroxyarylamine O-acetyltransferase,2.3.1.118,Q00267,0
+516,carbonate dehydratase (gamma class),4.2.1.1,P40881,6
+517,carbonate dehydratase (beta class),4.2.1.1,P61517,4
+518,triacylglycerol lipase (EstA),3.1.1.3,P37957,5
+519,triacylglycerol lipase (Pseudomonas family),3.1.1.3,Q05489,5
+520,triacylglycerol lipase (type B carboxylestrase),3.1.1.3,P22394,5
+521,homoserine dehydrogenase,1.1.1.3,P31116,0
+522,palmitoyl[protein] hydrolase (type 1),3.1.2.22,P45478,0
+523,palmitoyl[protein] hydrolase (type 2),3.1.2.22,Q9UMR5,5
+524,histone acetyltransferase (GCN5 family),2.3.1.48,Q92830,4
+525,histone acetyltransferase (MYST family),2.3.1.48,Q08649,12
+526,malate dehydrogenase (type 2),1.1.1.37,P11708,3
+527,malate dehydrogenase (type 1),1.1.1.37,P61889,3
+528,phospholipase A2 (prokaryotic/fungal),3.1.1.4,Q6UV28,3
+529,phospholipase A2 (group group IVA),3.1.1.4,P47712,5
+530,colicin-E3,3.1.-.-,"P00646, P02984",5
+531,L-carnitine CoA-transferase,2.8.3.21,P31572,5
+532,secondary-alcohol dehydrogenase (coenzyme-F420),1.1.98.5,O93734,4
+533,"G-protein alpha subunit, group I (GTPase)",3.6.5.-,P10824,3
+534,myosin ATPase,5.6.1.8,P08799,15
+535,protein-synthesizing GTPase (elongation factor Tu),3.6.5.3,"P0CE47, Q7M0J8",3
+536,magnesium chelatase,6.6.1.1,P26239,0
+537,glutamine synthetase (type I),6.3.1.2,P9WN39,5
+538,biotin---[acetyl-CoA-carboxylase] ligase,6.3.4.15,P06709,4
+539,phenylalanine---tRNA ligase,6.1.1.20,"P27001, P27002",0
+540,threonine---tRNA ligase,6.1.1.3,P0A8M3,3
+541,5-formyltetrahydrofolate cyclo-ligase,6.3.3.2,P75430,5
+542,"carboxy-cis,cis-muconate cyclase",5.5.1.5,P38677,3
+543,"ditrans,polycis-undecaprenyl-diphosphate synthase [(2E,6E)-farnesyl-diphosphate specific]",2.5.1.31,O82827,0
+544,UDP-N-acetylglucosamine 2-epimerase,5.1.3.14,P27828,0
+545,1-aminocyclopropane-1-carboxylate deaminase,3.5.99.7,Q7M523,19
+546,fructose-bisphosphatase,3.1.3.11,P00636,12
+547,"homogentisate 1,2-dioxygenase",1.13.11.5,Q93099,9
+548,"endo-1,4-beta-xylanase (glycosyl hydrolase 10)",3.2.1.8,P07986,3
+549,exodeoxyribonuclease (lambda-induced),3.1.11.3,P06229,0
+550,2-dehydro-3-deoxy-phosphogluconate aldolase,4.1.2.14,P0A955,9
+551,phenol 2-monooxygenase,1.14.13.7,P15245,6
+552,aconitate hydratase,4.2.1.3,P20004,3
+553,N-acetylneuraminate lyase,4.1.3.3,P0A6L4,8
+554,nucleoside deoxyribosyltransferase,2.4.2.6,Q9R5V5,0
+555,L-amino-acid oxidase,1.4.3.2,P81382,5
+556,esterase (estA),3.1.1.-,P22266,5
+557,ADP-glyceromanno-heptose 6-epimerase,5.1.3.20,P67910,7
+558,non-specific acid phosphatases (class A),3.1.3.2,Q9S1A6,0
+559,cellulase (GH9),3.2.1.4,P26221,3
+560,cellulase (GH12),3.2.1.4,Q54331,3
+561,cellulase (GH45),3.2.1.4,P43316,3
+562,formate dehydrogenase,1.17.1.9,P07658,17
+563,formate dehydrogenase (nitrate-inducible),1.17.5.3,"P24183, P0AAJ3, P0AEK7",7
+564,ribonuclease V,3.1.27.8,"P13489, P03950",3
+565,tRNA-intron lyase,4.6.1.16,Q58819,3
+566,biliverdin reductase,1.3.1.24,P46844,3
+567,glucose oxidase,1.1.3.4,P13006,2
+568,lipopolysaccharide 3-alpha-galactosyltransferase,2.4.1.44,Q93EK7,5
+569,fumarate hydratase (class II),4.2.1.2,P05042,4
+570,"β-N-acetylglucosaminylglycopeptide β-1,4-galactosyltransferase",2.4.1.38,P08037,3
+571,glycerate dehydrogenase,1.1.1.29,P36234,3
+572,catalase (manganese dependent),1.11.1.6,P60355,0
+573,catalase (HPII),1.11.1.6,P21179,0
+574,beta-ketoacyl-acyl-carrier-protein synthase II,2.3.1.179,P0AAI5,6
+575,adenosylmethionine decarboxylase (eukaryotic),4.1.1.50,P17707,0
+576,D-lactate dehydrogenase,1.1.1.28,P26297,3
+577,inositol-phosphate phosphatase,3.1.3.25,P29218,4
+578,ferrochelatase,4.99.1.1,P22830,5
+579,glutamate dehydrogenase,1.4.1.2,P24295,5
+580,"glucan endo-1,3-beta-D-glucosidase",3.2.1.39,P15737,5
+581,hydroxylamine oxidase,1.7.2.6,Q50925,0
+582,isomaltulose synthase,5.4.99.11,Q8KR84,3
+583,linoleate 9S-lipoxygenase,1.13.11.58,P09186,0
+584,L-lactate dehydrogenase,1.1.1.27,P00341,3
+585,zinc D-Ala-D-Ala carboxypeptidase,3.4.17.14,P00733,0
+586,N-acetylmuramoyl-L-alanine amidase,3.5.1.28,P00806,0
+587,leucyl aminopeptidase,3.4.11.1,P00727,0
+588,thymidine kinase,2.7.1.21,P03176,3
+589,calpain-2,3.4.22.53,"P17655, P04632",5
+590,pectin lyase A (polysaccharide lyase 1 family),4.2.2.10,Q01172,0
+591,stromelysin 1,3.4.24.17,P08254,4
+592,glucokinase,2.7.1.2,P35557,3
+593,glycerol-3-phosphate dehydrogenase (NAD+),1.1.1.8,P90551,4
+594,protein-arginine deiminase,3.5.3.15,Q9UM07,6
+595,scytalidopepsin B,3.4.23.32,P15369,3
+596,deuterolysin,3.4.24.39,P46076,0
+597,ubiquitinyl hydrolase 1 (peptidase C12 type),3.4.19.12,P15374,0
+598,streptopain,3.4.22.10,P0C0J0,0
+599,dipeptidase E,3.4.13.21,P36936,0
+600,methane monooxygenase (soluble),1.14.13.25,"P27354, P27353, P27355",8
+601,myeloperoxidase,1.11.2.2,P05164,0
+602,6-deoxyerythronolide-B synthase,2.3.1.94,Q03133,5
+603,[pyruvate dehydrogenase (acetyl-transferring)] kinase,2.7.11.2,Q64536,0
+604,[ribulose-bisphosphate carboxylase]-lysine N-methyltransferase,2.1.1.127,Q43088,10
+605,choline O-acetyltransferase,2.3.1.6,P32738,0
+606,enoyl-[acyl-carrier-protein] reductase (NADH),1.3.1.9,P0AEK4,3
+607,ADP-ribosyl cyclase,3.2.2.6,P29241,0
+608,streptogrisin B,3.4.21.81,"P00777, P68390",5
+609,alpha-lytic endopeptidase,3.4.21.12,P00778,5
+610,precorrin-2 dehydrogenase,1.3.1.76,P15807,3
+611,5'-nucleotidase (bacterial),3.1.3.5,P07024,4
+612,anhydrosialidase,4.2.2.15,Q27701,3
+613,deoxyribose-phosphate aldolase,4.1.2.4,P0A6L0,7
+614,3-deoxy-8-phosphooctulonate synthase,2.5.1.55,P0A715,4
+615,deoxyguanosine kinase,2.7.1.113,Q16854,3
+616,hyaluronoglucosaminidase,3.2.1.35,Q08169,3
+617,opine dehydrogenase,1.5.1.28,Q44297,5
+618,"saccharopine dehydrogenase (NADP+, L-glutamate-forming)",1.5.1.10,Q9P4R4,4
+619,glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating),1.2.1.59,P10618,7
+620,"enoyl-[acyl-carrier-protein] reductase (NADPH, B-specific)",1.3.1.10,Q8WZM3,3
+621,caffeate O-methyltransferase,2.1.1.68,P28002,4
+622,"alpha,alpha-trehalose-phosphate synthase (UDP-forming)",2.4.1.15,P31677,3
+623,neprilysin,3.4.24.11,P08473,0
+624,bleomycin hydrolase,3.4.22.40,Q01532,5
+625,polynucleotide 5'-hydroxyl-kinase,2.7.1.78,P06855,0
+626,bontoxilysin,3.4.24.69,P10844,4
+627,protein-disulfide reductase,1.8.1.8,P36655,6
+628,"small GTPase superfamily, ARF type",3.6.5.-,"Q9D0J4, O43924",0
+629,carnitine O-acetyltransferase,2.3.1.7,P47934,5
+630,dihydroorotase,3.5.2.3,P05020,4
+631,cutinase,3.1.1.74,P00590,5
+632,DNA nucleotidylexotransferase,2.7.7.31,P09838,3
+633,pyroglutamyl-peptidase I,3.4.19.3,P46107,5
+634,phospholipase D,3.1.4.4,P84147,4
+635,signal peptidase I,3.4.21.89,P00803,5
+636,cytosine deaminase (yeast),3.5.4.1,Q12178,10
+637,(deoxy)nucleoside-phosphate kinase,2.7.4.13,P04531,0
+638,neurolysin,3.4.24.16,P42676,0
+639,phosphopantothenoylcysteine decarboxylase,4.1.1.36,Q9SWE5,5
+640,kanamycin kinase,2.7.1.95,P0A3Y5,0
+641,anthrax lethal factor endopeptidase,3.4.24.83,P15917,4
+642,vesicle-fusing ATPase,3.6.4.6,P18708,2
+643,acetate kinase,2.7.2.1,P38502,2
+644,"limonene-1,2-epoxide hydrolase",3.3.2.8,Q9ZAG3,3
+645,rhamnulose-1-phosphate aldolase,4.1.2.19,P32169,4
+646,phosphoribosylaminoimidazolecarboxamide formyltransferase,2.1.2.3,P31939,3
+647,kanamycin nucleotidyltransferase,2.7.7.-,P05057,3
+648,"3,4-dihydroxy-2-butanone-4-phosphate synthase",4.1.99.12,Q60364,0
+649,maltose phosphorylase,2.4.1.8,Q7SIE1,2
+650,phospholipase A1,3.1.1.32,P0A921,5
+651,hexokinase (type II),2.7.1.1,P04807,0
+652,4-hydroxy-2-oxovalerate aldolase,4.1.3.39,"P51016, Q52060",4
+653,diphosphate---fructose-6-phosphate 1-phosphotransferase,2.7.1.90,P70826,3
+654,4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase,2.7.1.148,Q8FI04,3
+655,DNA-3-methyladenine glycosylase I,3.2.2.20,P05100,0
+656,adenosinetriphosphatase,3.6.1.3,P19120,0
+657,mitochondrial processing peptidase,3.4.24.64,"P11914, P10507",4
+658,"arabinogalactan endo-1,4-beta-galactosidase",3.2.1.89,P48842,3
+659,DNA-formamidopyrimidine glycosylase,3.2.2.23,P05523,9
+660,superoxide reductase,1.15.1.2,P82385,4
+661,arylsulfatase,3.1.6.1,P51691,4
+662,1-phosphatidylinositol-5-phosphate 4-kinase,2.7.1.149,P78356,0
+663,ribokinase,2.7.1.15,P0A9J6,3
+664,dihydroneopterin aldolase,4.1.2.25,P56740,3
+665,Formate-dependent phosphoribosylglycinamide formyltransferase,2.1.2.-,P33221,4
+666,alpha-amino-acid esterase,3.1.1.43,Q6YBS3,5
+667,alpha-N-arabinofuranosidase,3.2.1.55,Q9XBQ3,3
+668,leishmanolysin,3.4.24.36,P08148,0
+669,carbamate kinase,2.7.2.2,P0A2X8,2
+670,hydroxymethylpyrimidine kinase,2.7.1.49,P55882,0
+671,N-carbamoyl-D-amino-acid hydrolase,3.5.1.77,Q44185,6
+672,"protocatechuate 4,5-dioxygenase",1.13.11.8,"P22635, P22636",0
+673,cellobiose dehydrogenase (acceptor),1.1.99.18,Q01738,7
+674,N-carbamoyl-D-amino-acid hydrolase,3.5.1.77,P60327,0
+675,glutaconyl-CoA decarboxylase,7.2.4.5,Q06700,4
+676,D-stereospecific aminopeptidase (peptidase S58 family),3.4.11.19,Q59632,5
+677,pyridoxal 5'-phosphate synthase,1.4.3.5,P0AFI7,0
+678,HslU---HslV peptidase,3.4.25.2,"P0A7B8, P0A6H5",5
+679,adenain,3.4.22.39,"P03252, P03274",5
+680,ribose-5-phosphate isomerase,5.3.1.6,P37351,7
+681,pectinesterase,3.1.1.11,P83218,5
+682,cathepsin H,3.4.22.16,O46427,0
+683,"3,4-dihydroxy-2-butanone-4-phosphate synthase",4.1.99.12,Q8TG90,8
+684,mannuronate-specific alginate lyase,4.2.2.3,Q9KWU1,2
+685,anthocyanidin synthase,1.14.20.4,Q96323,8
+686,diisopropyl-fluorophosphatase,3.1.8.2,Q7SIG4,7
+687,deoxyhypusine synthase,2.5.1.46,P49366,7
+688,classical-complement-pathway C3/C5 convertase,3.4.21.43,Q5JP69,5
+689,o-succinylbenzoate synthase,4.2.1.113,P29208,3
+690,dextranase,3.2.1.11,P48845,5
+691,histone-lysine N-methyltransferase (Suvar3-9 subfamily),2.1.1.43,"Q8X225, P61830",4
+692,protein-L-isoaspartate(D-aspartate) O-methyltransferase,2.1.1.77,Q56308,2
+693,ribonuclease 4,4.6.1.18,P34096,5
+694,6-deoxyerythronolide B hydroxylase,1.14.15.35,Q00441,18
+695,purine-nucleoside phosphorylase,2.4.2.1,Q8I3X4,4
+696,hexokinase (type I),2.7.1.1,P19367,3
+697,12-oxophytodienoate reductase,1.3.1.42,Q9FEW9,0
+698,xanthine dehydrogenase (bacterial),1.17.1.4,"O54050, O54051",0
+699,cytochrome P450 (BM-3),1.14.14.1,P14779,8
+700,deoxycytidylate 5-hydroxymethyltransferase,2.1.2.8,P08773,9
+701,dimethylsulfoxide reductase,1.8.5.3,Q57366,0
+702,uroporphyrinogen-III C-methyltransferase,2.1.1.107,P25924,7
+703,peptide chain release factor N5-glutamine methyltransferase,2.1.1.297,Q9WYV8,3
+704,dihydrolipoyllysine-residue succinyltransferase,2.3.1.61,P0AFG6,5
+705,rhamnogalacturonan acetylesterase,3.1.1.86,Q00017,5
+706,D-Ala-D-Ala dipeptidase,3.4.13.22,Q06241,4
+707,arginine decarboxylase,4.1.1.19,Q57764,0
+708,phenylalanine ammonia-lyase,4.3.1.24,P24481,9
+709,cytochrome-c peroxidase (mono-heme type),1.11.1.5,P00431,8
+710,cytosine deaminase (bacterial),3.5.4.1,P25524,6
+711,glyceraldehyde-3-phosphate dehydrogenase (NADP+),1.2.1.9,Q59931,6
+712,S-(hydroxymethyl)glutathione synthase,4.4.1.22,Q51669,3
+713,cystathionine beta-synthase,4.2.1.22,P35520,7
+714,ubiquinol oxidase (H+-transporting),7.1.1.3,"P0ABI8, P0ABJ1, P0ABJ3",0
+715,protein-methionine-S-oxide reductase (MsrB),1.8.4.11,P14930,14
+716,nicotinamidase,3.5.1.19,O58727,5
+717,ornithine cyclodeaminase,4.3.1.12,Q88H32,5
+718,caspase-1,3.4.22.36,P29466,5
+719,prostaglandin-D synthase,5.3.99.2,O35543,0
+720,creatininase,3.5.2.10,P83772,4
+721,2-dehydropantoate 2-reductase,1.1.1.169,P0A9J4,3
+722,acetolactate synthase (catabolic),2.2.1.6,P27696,8
+723,subtilisin,3.4.21.62,P00782,5
+724,repressor LexA,3.4.21.88,P0A7C2,5
+725,aldehyde reductase,1.1.1.2,P15121,3
+726,peptide amidase,3.5.1.-,Q9ZIV5,13
+727,phosphoserine phosphatase,3.1.3.3,Q58989,3
+728,myristoyl-ACP-specific thioesterase,2.3.1.-,P05521,5
+729,protein-glutamate methylesterase (CheD),3.1.1.61,"Q9X006, Q9X005",0
+730,threonine synthase,4.2.3.1,P16120,11
+731,fatty acid amide hydrolase,3.5.1.99,P97612,6
+732,dCTP deaminase,3.5.4.13,P28248,10
+733,esterase,3.1.1.-,Q3HWU8,5
+734,protein disulfide oxidoreductase,1.8.4.-,"P0AEG4, P0A6M2",6
+735,cytochrome-c oxidase (BA3 type),1.9.3.1,"Q5SJ79, Q5SJ80, P82543",0
+736,mannose-6-phosphate isomerase,5.3.1.8,Q8ZWV0,5
+737,"beta-lysine 5,6-aminomutase",5.4.3.3,"E3PRJ5, E3PRJ4",10
+738,"phosphoglycerate mutase (2,3-bisphosphoglycerate-independent)",5.4.2.12,Q9X519,8
+739,L-aspartate oxidase,1.4.3.16,P10902,6
+740,arylesterase,3.1.1.2,P27170,4
+741,histidinol dehydrogenase,1.1.1.23,P06988,5
+742,kynureninase,3.7.1.3,P83788,11
+743,"quercetin 2,3-dioxygenase",1.13.11.24,Q7SIC2,14
+744,GyrA intein (Class 1 intein),4.3.2.-,P72065,5
+745,DNA topoisomerase (ATP-hydrolysing),5.6.2.2,"P0AES7, P0AES4",7
+746,L-peptidase,3.4.22.46,P03305,6
+747,gamma-glutamyl hydrolase,3.4.19.9,Q92820,5
+748,D-aminoacyl-tRNA deacylase,3.1.1.96,P44814,8
+749,cytochrome-c peroxidase (di-heme type),1.11.1.5,P83787,0
+750,4-hydroxybutanoyl-CoA dehydratase,4.2.1.120,P55792,7
+751,CDP-diacylglycerol diphosphatase,3.6.1.26,Q8ZKR2,0
+752,dihydrofolate reductase (type II),1.5.1.3,P00383,2
+753,imidazole glycerol phosphate synthase,4.1.3.-,Q9X0C6,7
+754,3'-5' exonuclease,3.1.11.-,P03007,4
+755,lysophospholipase,3.1.1.5,P0ADA1,5
+756,protein kinase C,2.7.11.13,P41743,0
+757,cAMP-dependent protein kinase,2.7.11.11,"P00517, P61926",3
+758,hydroperoxide dehydratase,4.2.1.92,O16025,6
+759,cystathionine gamma-synthase,2.5.1.48,P00935,14
+760,non-specific serine/threonine protein kinase,2.7.11.1,"O32727, O32728",2
+761,protein-glutamine gamma-glutamyltransferase (bacterial),2.3.2.13,P81453,7
+762,glycine C-acetyltransferase,2.3.1.29,P0AB77,9
+763,picornain 3C,3.4.22.28,P03306,0
+764,glucosylceramidase,3.2.1.45,P04062,4
+765,3-dehydro-L-gulonate 2-dehydrogenase,1.1.1.130,P37672,3
+766,formyltetrahydrofolate dehydrogenase,1.5.1.6,P28037,0
+767,biotin synthase,2.8.1.6,P12996,0
+768,Renilla-luciferin 2-monooxygenase,1.13.12.5,Q27709,7
+769,NAD+---diphthamide ADP-ribosyltransferase,2.4.2.36,"P32324, P11439",0
+770,"alpha-1,3-mannosyl-glycoprotein 2-beta-N-acetylglucosaminyltransferase",2.4.1.101,P27115,3
+771,2-hydroxymuconate-semialdehyde hydrolase,3.7.1.9,P96965,7
+772,phosphopantothenate-cysteine ligase,6.3.2.5,P0ABQ0,0
+773,NAD+---diphthamide ADP-ribosyltransferase,2.4.2.36,P00588,0
+774,lysozyme (glycosyl hydrolase 25 family),3.2.1.17,P15057,7
+775,shikimate dehydrogenase,1.1.1.25,Q5SJF8,3
+776,hepacivirin,3.4.21.98,"P27958, O39914",0
+777,aspartate transaminase,2.6.1.1,P00509,0
+778,homoserine kinase,2.7.1.39,Q58504,2
+779,plus-end-directed kinesin ATPase,5.6.1.3,P48467,0
+780,DNA helicase,3.6.4.12,Q5SL87,0
+781,UDP-N-acetylmuramoylpentapeptide-lysine N6-alanyltransferase,2.3.2.10,Q9EY50,7
+782,D-stereospecific aminopeptidase (peptidase S12 family),3.4.11.19,Q9ZBA9,0
+783,glycerol-3-phosphate O-acyltransferase,2.3.1.15,P10349,4
+784,3'-5' exoribonuclease 1,3.1.-.-,Q8IV48,3
+785,phosphoglycerate dehydrogenase,1.1.1.95,P0A9T0,3
+786,peptidyl-Lys metalloendopeptidase,3.4.24.20,P81054,0
+787,uridine phosphorylase,2.4.2.3,P12758,11
+788,DNA-directed RNA polymerase,2.7.7.6,P04050,3
+789,ubiquitinyl hydrolase 1 (peptidase C19 type),3.4.19.12,"Q93009, P0CG48",5
+790,"glucan 1,3-beta-glucosidase",3.2.1.58,Q9XEI3,0
+791,colicin-E9,3.1.21.1,"P13479, P09883",4
+792,protein disulfide oxidoreductase,1.8.4.-,P68688,4
+793,"mannosyl-oligosaccharide 1,3-1,6-alpha-mannosidase",3.2.1.114,Q24451,5
+794,"2',3'-cyclic-nucleotide 3'-phosphodiesterase",3.1.4.37,O04147,3
+795,heme oxygenase (biliverdin-producing),1.14.14.18,P71119,0
+796,polynucleotide adenylyltransferase,2.7.7.19,P29468,2
+797,ribulose-bisphosphate carboxylase (type II),4.1.1.39,P04718,7
+798,t-plasminogen activator,3.4.21.68,P00750,5
+799,arsenite-transporting ATPase,7.3.2.7,P08690,0
+800,dihydropyrimidine dehydrogenase (NADP+),1.3.1.2,Q28943,5
+801,galactosylgalactosylxylosylprotein 3-beta-glucuronosyltransferase,2.4.1.135,O94766,3
+802,adenine phosphoribosyltransferase,2.4.2.7,Q967M2,7
+803,aldehyde dehydrogenase (NAD+) (class 2),1.2.1.3,P05091,6
+804,glutamyl-tRNA reductase,1.2.1.70,Q9UXR8,4
+805,staphopain,3.4.22.28,P0C1S6,5
+806,gingipain R,3.4.22.37,P95493,5
+807,adenine DNA glycosylase,3.2.2.31,P83847,5
+808,tricorn protease,3.4.21.-,P96086,0
+809,"polyamine oxidase (propane-1,3-diamine-forming)",1.5.3.14,O64411,7
+810,"fructose-2,6-bisphosphate 2-phosphatase",3.1.3.46,P25114,5
+811,UDP-N-acetylglucosamine pyrophosphorylase,2.7.7.23,P0ACC7,3
+812,5'-nucleotidase (mitochondrial),3.1.3.5,Q9NPB1,3
+813,branched-chain-amino-acid transaminase,2.6.1.42,P0AB80,0
+814,cathepsin S,3.4.22.27,P25774,5
+815,caspase-3,3.4.22.56,P42574,5
+816,caspase-9,3.4.22.62,"P98170, P55211",5
+817,"chitinase (GH18, class II)",3.2.1.14,P20533,3
+818,caspase-8,3.4.22.61,Q14790,5
+819,chitinase C,3.2.1.14,O50152,4
+820,Ulp1 peptidase,3.4.22.68,"Q96LD8, Q15843",5
+821,omptin,3.4.23.49,P09169,12
+822,cholesterol oxidase,1.1.3.-,Q7SID9,6
+823,ADP-ribose diphosphatase,3.6.1.13,O33199,2
+824,mono-ADP-ribosyltransferase C3,2.4.2.-,P15879,7
+825,rRNA N-glycosylase,3.2.2.22,P16094,6
+826,xyloglucan:xyloglucosyl transferase,2.4.1.207,Q8GZD5,3
+827,fructan beta-fructosidase,3.2.1.80,Q96TU3,3
+828,exo-alpha-sialidase (GH34 Family),3.2.1.18,P03472,3
+829,endo-alpha-sialidase,3.2.1.129,Q04830,9
+830,ubiquitinyl hydrolase 1 (peptidase C30 type),3.4.19.12,P0C6X7,5
+831,"glucan 1,3-beta-glucosidase",3.2.1.58,P29717,3
+832,rRNA endonuclease,3.1.27.10,P00655,3
+833,DNA helicase,3.6.4.12,P56255,2
+834,double-stranded uracil-DNA glycosylase,3.2.2.29,Q13569,8
+835,exo-alpha-sialidase (GH33 Family),3.2.1.18,Q02834,3
+836,exodeoxyribonuclease (lambda-induced),3.1.11.3,P03697,12
+837,intron-encoded endonuclease I-PpoI,3.1.-.-,Q94702,3
+838,Colicin-E7,3.1.-.-,"Q03708, Q47112",3
+839,very short patch repair endonuclease,3.1.-.-,P09184,3
+840,"alpha-2,3-sialyltransferase",2.4.99.-,Q9LAK3,4
+841,penicillin amidase (peptidase S45 family),3.5.1.11,P06875,5
+842,glucose-6-phosphate isomerase,5.3.1.9,Q9N1E2,5
+843,glucose-6-phosphate dehydrogenase,1.1.1.49,P11411,3
+844,dUTP diphosphatase,3.6.1.23,P06968,3
+845,cyanase,4.2.1.104,P00816,0
+846,2-dehydro-3-deoxyglucarate aldolase,4.1.2.20,P23522,4
+847,epoxide hydrolase,3.3.2.10,O31243,5
+848,L-cysteine/cystine lyase,4.4.1.35,Q9ZHG9,0
+849,Ca(II)-transporting ATPase,7.2.2.10,P04191,0
+850,glutamine---tRNA ligase,6.1.1.18,P00962,0
+851,glutathione peroxidase,1.11.1.9,P00435,0
+852,(S)-2-hydroxy-acid oxidase,1.1.3.15,P05414,0
+853,"cob(I)yrinic acid a,c-diamide adenosyltransferase",2.5.1.17,P31570,0
+854,4-aminobutyrate transaminase,2.6.1.19,P80147,0
+855,cysteine desulfurase,2.8.1.7,P77444,22
+856,"inositol-1,4-bisphosphate 1-phosphatase",3.1.3.57,P21327,4
+857,phosphoenolpyruvate carboxylase,4.1.1.31,P00864,6
+858,indanol dehydrogenase,1.1.1.112,Q04828,0
+859,isochorismatase,3.3.2.1,P0DPB9,0
+860,ornithine decarboxylase,4.1.1.17,P43099,0
+861,D-galactarolactone isomerase,5.4.1.4,A9CEQ7,3
+862,cytochrome-b5 reductase,1.6.2.2,P83686,0
+863,phosphoenolpyruvate carboxykinase (GTP),4.1.1.32,P35558,3
+864,primary-amine oxidase,1.4.3.21,P46883,0
+865,cysteine synthase,2.5.1.47,P0A1E3,0
+866,cephalosporin-C deacetylase,3.1.1.41,P94388,5
+867,Glutathione S-transferase class-μ,2.5.1.18,P30114,8
+868,glucose-fructose oxidoreductase,1.1.99.28,Q07982,0
+869,NAD+---protein-arginine ADP-ribosyltransferase,2.4.2.31,P20974,0
+870,acetylglutamate kinase,2.7.2.8,Q9SCL7,0
+871,3-mercaptopyruvate sulfurtransferase,2.8.1.2,Q7K9G0,0
+872,type I protein arginine methyltransferase,2.1.1.319,Q63009,0
+873,orotate phosphoribosyltransferase,2.4.2.10,P0A7E3,4
+874,5-carboxymethyl-2-hydroxymuconate Delta-isomerase,5.3.3.10,Q05354,3
+875,levansucrase,2.4.1.10,P05655,0
+876,UDP-N-acetylmuramate---L-alanine ligase,6.3.2.8,P45066,0
+877,6-phospho-beta-galactosidase,3.2.1.85,P11546,0
+878,peptide-N4-(N-acetyl-beta-glucosaminyl)asparagine amidase,3.5.1.52,P21163,0
+879,dimethylglycine oxidase (tetrahydrofolate utilising),1.5.3.-,Q9AGP8,0
+880,mannose-6-phosphate isomerase (type I),5.3.1.8,P34948,6
+881,tRNA-guanine transglycosylase,2.4.2.29,P28720,0
+882,RNA-3'-phosphate cyclase,6.5.1.4,P46849,0
+883,D-alanine---D-alanine ligase,6.3.2.4,P07862,0
+884,serine---tRNA ligase,6.1.1.11,P34945,0
+885,Serine-tRNA ligase (archaeal),6.1.1.11,Q46AN5,0
+886,threonine ammonia-lyase (biosynthetic),4.3.1.19,P04968,0
+887,glutamate formimidoyltransferase,2.1.2.5,P53603,0
+888,8-oxoguanine DNA-glycosylase (Nth/MutY family),4.2.99.18,P0AB83,0
+889,phosphogluconate dehydrogenase (decarboxylating),1.1.1.44,P00349,5
+890,ketol-acid reductoisomerase,1.1.1.86,Q01292,4
+891,Tetrahydroxynaphthalene reductase,1.1.1.252,Q12634,2
+892,dihydroorotate dehydrogenase (fumarate),1.3.98.1,A2RJT9,0
+893,medium-chain acyl-CoA dehydrogenase,1.3.8.7,P41367,0
+894,trimethylamine-N-oxide reductase (cytochrome c),1.7.2.3,O87948,3
+895,NADH peroxidase,1.11.1.1,P37062,0
+896,pectate lyase C (polysaccharide lyase 1 family),4.2.2.2,P11073,0
+897,type II site-specific deoxyribonuclease PvuII,3.1.21.4,P23657,0
+898,23S rRNA (adenine2085-N6)-dimethyltransferase,2.1.1.184,P13956,0
+899,beta-N-acetylhexosaminidase,3.2.1.52,P06865,3
+900,para-nitrobenzyl esterase,3.1.1.-,P37967,6
+901,prolyl oligopeptidase,3.4.21.26,P23687,0
+902,NAD-dependent formate dehydrogenase,1.17.1.9,P33160,0
+903,nitrite reductase (cytochrome cd1 type),1.7.2.1,P24474,0
+904,"3'(2'),5'-bisphosphate nucleotidase",3.1.3.7,P32179,4
+905,"glucan 1,4-alpha-maltohydrolase",3.2.1.133,P19531,0
+906,gelatinase A,3.4.24.24,P08253,0
+907,ribulose-bisphosphate carboxylase (type I),4.1.1.39,"P00880, P04716",7
+908,ribonuclease U2,4.6.1.20,P00654,0
+909,"6,7-dimethyl-8-ribityllumazine synthase",2.5.1.78,P11998,0
+910,scytalone dehydratase,4.2.1.94,P56221,3
+911,glyceraldehyde-3-phosphate dehydrogenase (phosphorylating) (type I),1.2.1.12,P56649,0
+912,endopeptidase Clp,3.4.21.92,P0A6G7,0
+913,alpha-galactosidase,3.2.1.22,Q9FXT4,0
+914,uroporphyrinogen decarboxylase,4.1.1.37,P06132,0
+915,catechol O-methyltransferase,2.1.1.6,P22734,0
+916,inorganic diphosphatase,3.6.1.1,P9WI55,4
+917,methionyl aminopeptidase,3.4.11.18,P56218,4
+918,ribonucleoside-diphosphate reductase (class I),1.17.4.1,"P00452, P69924",5
+919,NAD+---diphthamide ADP-ribosyltransferase,2.4.2.36,"P01555, P01556",0
+920,phosphoenolpyruvate---protein phosphotransferase,2.7.3.9,P08839,0
+921,lysozyme (glycosyl hydrolase 24 family),3.2.1.17,P00720,0
+922,acetylcholinesterase,3.1.1.7,P21836,5
+923,acylphosphatase,3.6.1.7,P41500,0
+924,licheninase (glycosyl hydrolase 16 family),3.2.1.73,P23904,0
+925,Nitrate reductase [NADH],1.7.1.3,P49050,5
+926,mannosyl-glycoprotein endo-beta-N-acetylglucosaminidase,3.2.1.96,P36911,0
+927,type II site-specific deoxyribonuclease FokI,3.1.21.4,P14870,0
+928,glycylpeptide N-tetradecanoyltransferase,2.3.1.97,P14743,0
+929,ornithine aminotransferase,2.6.1.13,P04181,0
+930,phthalate dioxygenase system,1.14.12.7,"P33164, Q9ZFQ5",0
+931,aminoacyl-tRNA hydrolase,3.1.1.29,P0A7D1,0
+932,"2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-succinyltransferase",2.3.1.117,P56220,0
+933,tyrosine phenol-lyase,4.1.99.2,P31013,12
+934,chloramphenicol O-acetyltransferase,2.3.1.28,P00484,0
+935,nitric-oxide synthase,1.14.13.39,P29474,0
+936,"protocatechuate 3,4-dioxygenase",1.13.11.3,"P00436, P00437",0
+937,ornithine decarboxylase,4.1.1.17,P00860,0
+938,adenosine C2 methyltransferase (RlmN),2.1.1.192,P36979,0
+939,E2 ubiquitin-conjugating enzyme,2.3.2.23,"P22515, P06104",3
+940,4-hydroxyproline betaine 2-epimerase,5.1.1.22,Q0FPQ4,0
+941,(R)-mandelonitrile lyase,4.1.2.10,Q945K2,3
+942,NikD,1.-.-.-,Q9X9P9,7
+943,7-carboxy-7-deazaguanine synthase,4.3.99.3,A0A0H3KB22,11
+944,Lactoperoxidase,1.11.1.7,A5JUY8,0
+945,nicotinate-nucleotide pyrophosphorylase (carboxylating) (type II),2.4.2.19,P43619,0
+946,"3,6-anhydro-alpha-L-galactonate cycloisomerase",5.5.1.25,H2IFX0,0
+947,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,4.2.1.59,Q9HXY7,4
+948,3-hexulose-6-phosphate isomerase,5.3.1.27,P42404,0
+949,alpha-D-ribose 1-methylphosphonate 5-phosphate C-P-lyase,4.7.1.1,P16688,7
+950,DDT-dehydrochlorinase,4.5.1.1,P20432,3
+951,N-sulfoglucosamine sulfohydrolase,3.10.1.1,P51688,6
+952,phosphohistidine phosphatase,3.9.1.3,Q9NRX4,3
+953,cathepsin X,3.4.18.1,Q9UBR2,0
+954,isotuberculosinol synthase,3.1.7.9,P9WJ61,6
+955,tuberculosinol synthase,3.1.7.8,P9WJ61,3
+956,L-serine ammonia-lyase,4.3.1.17,O59791,18
+957,L-Ala-D/L-Glu epimerase,5.1.1.20,O34508,4
+958,N-succinylamino acid racemase (type 2),5.1.1.-,Q81IL5,0
+959,muconate cycloisomerase (anti),5.5.1.1,A0QTN8,0
+960,mannonate dehydratase,4.2.1.8,A4XF23,4
+961,L-fuconate dehydratase,4.2.1.68,Q8P3K2,4
+962,L-rhamnonate dehydratase,4.2.1.90,Q8ZNF9,4
+963,mannonate dehydratase (uxuA),4.2.1.8,P24215,4
+964,intracellular protease,3.4.22.-,O59413,5
+965,Viperin,2.-.-.-,Q8CBB9,0
+966,dGTPase,3.1.5.1,P15723,0
+967,NADPH-dependent 7-cyano-7-deazaguanine reductase,1.7.1.13,Q9KTK0,9
+968,aldehyde oxidase,1.2.3.1,Q06278,11
+969,Phytoene desaturase (lycopene-forming),1.3.99.31,P21685,9
+970,Peptidoglycan glycosyltransferase,2.4.1.129,Q99T05,5
+971,2'-hydroxybiphenyl-2-sulfinate desulfinase,3.13.1.3,P54997,6
+972,3-hydroxydecanoyl-[acyl-carrier-protein] dehydratase,4.2.1.59,A5YV76,3
+973,DszC protein,1.14.14.21,A0A0C6DRW4,9
+974,fatty acid synthase - β-ketoreductase (KR),2.3.1.85,P49327,5
+975,DNA polymerase eta,2.7.7.7,Q9Y253,10
+976,α‑glucosidase maltase-glucoamylase,3.2.1.20,O43451,3
+977,tryptophan 7-halogenase,1.14.19.9,P95480,8
+978,D-arginine dehydrogenase,1.4.99.6,Q9HXE3,23
+979,nitrite dismutase,1.7.6.1,Q94734,4
+980,ferredoxin:thioredoxin reductase,1.8.7.2,Q55389,12
+981,ferredoxin:CoB-CoM heterodisulfide reductase,1.8.7.3,A0A2D0TCB4,5
+982,GMP reductase,1.7.1.7,P36959,3
+983,2-hydroxychromene-2-carboxylate isomerase,5.99.1.4,Q51948,4
+984,phosphonate dehydrogenase,1.20.1.1,O69054,4
+985,acyl-carrier-protein S-acetyltransferase,2.3.1.38,P19096,5
+986,Thiosulfate dehydrogenase,1.8.2.2,D3RVD4,4
+987,xanthine oxidase,1.17.3.2,P80457,11
+988,Nudix hydrolase (YmfB),3.6.1.28,A1AA28,3
+989,Retroviral integrase,2.7.7.-,P14350,12
+990,7-hydroxymethyl chlorophyll A reductase (HCAR),1.17.7.2,Q8GS60,5
+991,4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (IspG),1.17.7.3,Q5SLI8,6
+992,Resorcylate decarboxylase,4.1.1.103,Q12BV1,3
+993,Glutathione S-transferase A,2.5.1.18,P09211,7
+994,deoxynucleoside triphosphate triphosphohydrolase SAMHD1,3.1.5.-,Q9Y3Z3,2
+995,oxalate oxidase,1.2.3.4,P45850,20
+996,Peptidoglycan-N-acetylglucosamine deacetylase Bc1960,3.5.1.104,Q81EK9,4
+997,lanthanide-dependent methanol dehydrogenase,1.1.2.10,I0JWN7,12
+998,histone deacetylase 6 enzyme (HDAC6),3.5.1.98,F8W4B7,3
+999,heparan sulfate glucosamine 3-O-sulfotransferase,2.8.2.30,Q9Y663,2
+1000,HIV-1 reverse transcriptase,2.7.7.49,P03366,3
+1001,Prolidase (Xaa-Pro dipeptidase),3.4.13.9,P12955,4
+1002,Glucansucrases (GTF-SI),2.4.1.125,P13470,3
+1003,Aspartate Ammonia Lyase,4.3.1.1,Q9LCC6,3
+1004,isopentenyl phosphate kinase (IPK),2.7.4.26,Q9HLX1,2
+1005,Phenylethanolamine N-methyltransferase,2.1.1.28,P11086,4

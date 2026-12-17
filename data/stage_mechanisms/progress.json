@@ -1,0 +1,71 @@
+{
+  "version": "1.0.0",
+  "records": 1378,
+  "steps": 5615,
+  "arrows": 15919,
+  "total_stages": 1378,
+  "concrete_stages": 1058,
+  "query_carrier_stages": 320,
+  "validation_mode": {
+    "concrete": 1058,
+    "query_carrier": 320
+  },
+  "total_steps": 5615,
+  "total_arrows": 15919,
+  "total_1e_arrows": 807,
+  "bare_h_plus_count": 0,
+  "cohort_counts": {
+    "canonical_archetypes": 144,
+    "enzymology_open": 124,
+    "literature_biosyn_open": 123,
+    "literature_mechanisms": 395,
+    "literature_modern": 38,
+    "mcsa_catalytic_open": 529,
+    "orgsyn_open": 25
+  },
+  "cohorts": {
+    "canonical_archetypes": {
+      "records": 144,
+      "steps": 509,
+      "arrows": 1382,
+      "verified_doi_cases": 0
+    },
+    "enzymology_open": {
+      "records": 124,
+      "steps": 562,
+      "arrows": 1536,
+      "verified_doi_cases": 0
+    },
+    "literature_biosyn_open": {
+      "records": 123,
+      "steps": 317,
+      "arrows": 964,
+      "verified_doi_cases": 123
+    },
+    "literature_mechanisms": {
+      "records": 395,
+      "steps": 1989,
+      "arrows": 5489,
+      "verified_doi_cases": 302
+    },
+    "literature_modern": {
+      "records": 38,
+      "steps": 253,
+      "arrows": 558,
+      "verified_doi_cases": 21
+    },
+    "mcsa_catalytic_open": {
+      "records": 529,
+      "steps": 1916,
+      "arrows": 5830,
+      "verified_doi_cases": 525
+    },
+    "orgsyn_open": {
+      "records": 25,
+      "steps": 69,
+      "arrows": 160,
+      "verified_doi_cases": 25
+    }
+  },
+  "retired_textbook_specific_records_to_private": 52
+}
