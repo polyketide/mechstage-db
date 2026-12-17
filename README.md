@@ -54,3 +54,7 @@ python3 tools/dmca_hygiene_gate.py
 
 ## External Benchmark Adapter (`eval_adapters/`)
 `mechstage-db` includes a read-only evaluation adapter (`eval_adapters/fukuyamabench_adapter.py`) to score models against externally obtained **FukuyamaBench** (`Dang et al., arXiv:2607.12771`, upstream `HaCTang/ReactionMechanismReasoning`, Apache-2.0) without hosting or redistributing any upstream problem files.
+
+## Companion Drawing & Curved-Arrow Agent Skill
+
+To render publication-grade ACS-1996 2D structures, scaffold-locked reaction schemes, and editable zero-occlusion ChemDraw curved-arrow mechanisms from these stage graphs, see **[`polyketide/chemdraw-mechanism-skill`](https://github.com/polyketide/chemdraw-mechanism-skill)** (MIT, clean-room local-first CLI & Agent Skill).
